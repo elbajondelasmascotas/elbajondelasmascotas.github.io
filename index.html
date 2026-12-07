@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Bajón de las Mascotas · Alimento para mascotas en Olmué</title>
+<meta name="description" content="El Bajón de las Mascotas, Olmué: alimento para perros, gatos y otras mascotas, arena, snacks, productos de aseo, piscina y huevos. Arma tu pedido y envíalo por WhatsApp. Reparto gratis hasta 5 km.">
+<meta name="theme-color" content="#163a50">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="icon" href="logo-sm.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="logo-sm.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="El Bajón de las Mascotas · Olmué">
+<meta property="og:description" content="Alimento para mascotas, arena, snacks, aseo, piscina y huevos. Pide por WhatsApp, reparto gratis hasta 5 km.">
+<meta property="og:image" content="logo.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "PetStore", "name": "El Bajón de las Mascotas", "description": "Alimento para perros, gatos y otras mascotas, arena para gatos, snacks, productos de aseo, piscina y huevos en Olmué. Pedidos por WhatsApp y reparto gratis hasta 5 km.", "telephone": "+56993949468", "email": "Elbajondelasmascotas@gmail.com", "image": "logo.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Avenida Lo Narváez 5850, local 3", "addressLocality": "Olmué", "addressRegion": "Valparaíso", "addressCountry": "CL"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:30", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "16:30", "closes": "20:00"}], "paymentAccepted": "Efectivo, transferencia, tarjeta de débito y crédito", "sameAs": ["https://www.instagram.com/elbajon_delasmascotas/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Grandstander:wght@800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf4e4,#0f202b);--card:light-dark(#fff,#16303f);--ink:light-dark(#163a50,#f7ecd0);--mute:light-dark(#5d6b70,#a9bcc4);--line:light-dark(#e8dcc0,#264a5e);--sun:#f5c50b;--tom:#245e80;--dark:#163a50;--cream:#f7ecd0;--wood:#915c34;--wood-tex:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 54px,rgba(0,0,0,.18) 54px 57px,rgba(255,255,255,.05) 57px 60px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Grandstander,"Baloo 2",sans-serif;font-weight:800}h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--tom);outline-offset:2px}
+.price{white-space:nowrap;font-family:"Baloo 2",sans-serif;font-weight:800}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#0f2a3a;color:var(--cream);border-bottom:4px solid var(--wood);padding:10px max(5vw,16px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:800 20px/1 "Baloo 2",sans-serif;color:#fff;text-decoration:none}
+.cartbtn{background:var(--sun);color:var(--dark);border:0;border-radius:999px;padding:10px 16px;min-height:44px;font-weight:800}
+.hero{background:var(--wood-tex),linear-gradient(160deg,#2a6a8f,#163a50);color:var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,56px);color:var(--cream)}.hero h1 span{color:var(--sun)}
+.hero p{font-size:17px;max-width:34em;margin:14px 0 22px}
+/* Guiño al aseo: burbujas de jabón que suben despacio */
+.hero,.cart{position:relative;overflow:hidden}
+.hero>.wrap,.cart>.wrap{position:relative;z-index:1}
+.bubbles{position:absolute;inset:0;pointer-events:none;z-index:0}
+.bubbles i{position:absolute;bottom:-60px;left:var(--l);width:var(--s);height:var(--s);border-radius:50%;
+ background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.75) 0 8%,rgba(255,255,255,.12) 22%,rgba(170,225,255,.10) 60%,rgba(255,255,255,.28) 100%);
+ box-shadow:inset 0 0 6px rgba(255,255,255,.35),inset -3px -4px 8px rgba(245,197,11,.12);border:1px solid rgba(255,255,255,.35);
+ animation:sube var(--d) linear var(--dl) infinite}
+@keyframes sube{0%{transform:translate(0,0) scale(.85);opacity:0}10%{opacity:.9}50%{transform:translate(var(--dx),-55vh) scale(1)}90%{opacity:.8}100%{transform:translate(calc(var(--dx)*-1),-115vh) scale(1.05);opacity:0}}
+@media (prefers-reduced-motion:reduce){.bubbles i{animation:none;bottom:auto;top:calc(var(--l)*.8);opacity:.6}}
+.chip .bub{display:inline-block;vertical-align:-3px;margin-right:6px}
+
+.logo{width:100%;height:auto;display:block;border-radius:14px;border:8px solid var(--wood);box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(-1.5deg)}
+.logo-wrap{position:relative;align-self:start;margin-top:10px}
+@media(min-width:601px){
+ .hero .intro{display:contents}
+ .hero h1{grid-column:1;grid-row:1;align-self:center}
+ .hero .logo-wrap{grid-column:2;grid-row:1;margin:0 0 50px;align-self:center}
+ .hero .intro>:not(h1){grid-column:1/-1}
+ .hero p{max-width:none;margin:6px 0 4px}
+ .hero .wrap{row-gap:14px}
+}
+.sticker{position:absolute;bottom:-52px;right:-8px;width:124px;height:124px;border-radius:50%;border:5px solid #fff;background:var(--sun);color:#163a50;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px;text-align:center;
+ font:800 15px/1.1 "Baloo 2",Nunito,sans-serif;transform:rotate(10deg);box-shadow:0 6px 0 rgba(0,0,0,.12),0 12px 22px rgba(0,0,0,.3);cursor:pointer;transition:transform .2s}
+.sticker:hover{transform:rotate(4deg) scale(1.05)}
+.sticker:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:600px){.sticker{width:96px;height:96px;bottom:-40px;right:-4px;font-size:12.5px}}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--cream);background:transparent;color:var(--cream);border-radius:999px;padding:8px 18px;min-height:44px;font-weight:800}
+.promo-chip{border-color:var(--sun);color:var(--sun)}
+.chip[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--dark)}
+@media(max-width:600px){.hero .wrap{grid-template-columns:1fr}.logo-wrap{order:-1}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#" id="goHome" aria-label="Ir al inicio"><img src="logo-sm.jpg" alt="" width="64" height="36" style="border-radius:6px">El Bajón de las Mascotas</a>
+  <button class="cartbtn" id="goCart">Mi pedido · <span id="cartCount">0</span></button>
+</div></header>
+
+<section class="hero band"><div class="wrap">
+  <div class="intro">
+    <h1>Para cuando a tu mascota le da <span>el bajón</span></h1>
+    <p>¡Hola, vecino! Aquí encuentras todo para regalonear a tu mascota, sea perro, gato o cualquier otro integrante peludo (o con plumas) de la familia, y además productos de aseo para dejar todo limpiecito. Elige lo que necesitas, arma tu pedido y escríbenos por WhatsApp. ¡Nosotros nos encargamos del resto!</p>
+    <div class="chips" role="group" aria-label="Filtrar productos">
+      <button class="chip" data-f="perro" aria-pressed="false">Perros</button>
+      <button class="chip" data-f="gato" aria-pressed="false">Gatos</button>
+      <button class="chip" data-f="otras" aria-pressed="false">Otras mascotas</button>
+      <button class="chip" data-f="snack" aria-pressed="false">Snacks</button>
+      <button class="chip" data-f="aseo" aria-pressed="false">Arena para gatos</button>
+      <button class="chip" data-f="limpieza" aria-pressed="false">Productos de aseo</button>
+      <button class="chip" data-f="piscina" aria-pressed="false">Productos de piscina</button>
+      <button class="chip" data-f="huevo" aria-pressed="false">Huevos</button>
+      <button class="chip promo-chip" data-f="promo" aria-pressed="false">Promociones</button>
+    </div>
+    <style>
+    .search{position:relative;margin-top:16px;max-width:480px}
+    .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none}
+    .search input{width:100%;font:16px Nunito,sans-serif;padding:12px 44px 12px 46px;min-height:48px;border-radius:999px;border:2px solid var(--cream);background:#f7ecd0;color:#163a50}
+    .search input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+    .search input::-webkit-search-cancel-button{display:none}
+    .search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:999px;background:#163a50;color:#f7ecd0;font-weight:800}
+    </style>
+    <form class="search" role="search" id="sForm">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#163a50" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21" stroke-linecap="round"/></svg>
+      <input type="search" id="q" placeholder="Buscar producto, marca o huevos…" aria-label="Buscar productos" autocomplete="off">
+      <button type="button" class="clr" id="qClr" aria-label="Borrar búsqueda" hidden>✕</button>
+    </form>
+  </div>
+  <div class="logo-wrap"><img class="logo" id="logoHome" style="cursor:pointer" title="Ir al inicio" src="logo.jpg" alt="Letrero de El Bajón de las Mascotas" width="960" height="542">
+  <button class="sticker" data-f="limpieza" aria-label="Ver productos de aseo">
+    <span>¡Ahora también<br>productos<br>de aseo!</span>
+  </button>
+  </div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{background:#fff;aspect-ratio:1;display:block;width:100%;border:0;padding:6px}
+.card .row .btn{min-height:40px;padding:8px 12px;font-size:14px}
+.card .granel{font-size:12.5px;padding:3px 7px}
+.card img{width:100%;height:100%;object-fit:contain;display:block}
+.card .bd{padding:12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.tag{font-size:13px;font-weight:800;color:var(--mute)}
+.card h3{font-size:18px;line-height:1.15}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+.card .price{font-size:22px;color:var(--ink)}.card{box-shadow:0 2px 0 var(--line)}
+@media(max-width:600px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .card{border-radius:14px}
+ .card .bd{padding:9px;gap:4px}
+ .card h3{font-size:14.5px}
+ .card .tag{font-size:11px}
+ .card .price{font-size:18px}
+ .card .antes{font-size:13px;margin-left:4px}
+ .card .ahorro{font-size:11.5px}
+ .card .granel{font-size:11px;padding:2px 6px}
+ .card .row{flex-direction:column;align-items:stretch;gap:6px;padding-top:6px}
+ .card .row>span:last-child{display:grid!important;grid-template-columns:1fr 1fr;gap:6px!important}
+ .card .row .btn{min-height:36px;padding:6px 4px;font-size:12.5px}
+ .card .opt{flex-wrap:wrap;padding:5px 6px}
+ .card .opt b{font-size:12px}.card .opt .price{font-size:15px}
+ .card .opt .btn{min-height:34px;padding:5px 8px;font-size:12.5px;width:100%}
+ .card .opts>.btn.ghost{min-height:34px;padding:5px 8px;font-size:12.5px}
+}
+.btn{border:0;border-radius:12px;padding:10px 14px;min-height:44px;font-weight:800;background:var(--tom);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.sec-h{font-size:clamp(28px,3.6vw,40px)}
+.small{font-size:13px;color:var(--mute)}
+.antes{color:var(--mute);font-size:16px;font-weight:600;margin-left:8px;white-space:nowrap}
+.ahorro{display:block;font-size:13px;font-weight:800;color:#1f8a4c}
+.promo{background:var(--tom)!important;color:#fff;border-style:solid!important}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:auto;padding-top:6px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:10px;padding:5px 6px 5px 10px;font-size:14px;line-height:1.25}
+.opt b{font-size:13.5px;font-weight:700}
+.opt .price{font-size:17px}
+.opt .btn{min-height:38px;padding:6px 12px;font-size:14px;border-radius:10px}
+.opts>.btn.ghost{min-height:38px;padding:6px 12px;font-size:14px}
+.granel{display:inline-block;align-self:flex-start;font-size:14px;font-weight:800;background:color-mix(in srgb,var(--sun) 28%,transparent);border:1px dashed var(--wood);border-radius:8px;padding:4px 8px;margin-top:4px}
+</style>
+<style>
+.envio{background:var(--sun);color:var(--dark);padding:14px max(5vw,16px);border-bottom:4px solid var(--wood)}
+.envio .wrap{display:flex;align-items:center;gap:14px}
+.envio svg{flex:none}
+.envio p{margin:0;font-size:16px}.envio b{font-family:"Baloo 2",sans-serif;font-size:19px}
+</style>
+<section class="envio" aria-label="Reparto"><div class="wrap">
+  <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="14" width="26" height="18" rx="3" fill="#163a50"/><path d="M29 19h8l6 7v6H29z" fill="#245e80"/><path d="M32 21h4l4 5h-8z" fill="#f7ecd0"/><circle cx="12" cy="34" r="5" fill="#163a50" stroke="#f5c50b" stroke-width="3"/><circle cx="36" cy="34" r="5" fill="#163a50" stroke="#f5c50b" stroke-width="3"/></svg>
+  <p><b>Reparto gratis por las tardes, hasta 5 km a la redonda de nuestro local en Olmué.</b><br>Si estás más lejos, el despacho tiene un costo que te confirmamos por WhatsApp. Pagas antes por transferencia o al recibir, en efectivo o con máquina.<br><b>Domingos:</b> solo delivery hasta las 16:00, previamente acordado.</p>
+</div></section>
+
+<style>
+.local h2{margin-bottom:6px}
+.horario+.horario{margin-left:8px}
+@media(max-width:600px){.horario+.horario{margin-left:0}}
+.horario svg{flex:none}
+.horario{display:inline-flex;align-items:center;gap:8px;margin:2px 0 10px;padding:6px 12px;border-radius:14px;background:color-mix(in srgb,var(--sun) 30%,transparent);border:1px dashed var(--wood);font-size:15px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 12px;scrollbar-width:thin}
+.gal figure{flex:none;margin:0;scroll-snap-align:start;position:relative}
+.gal img{height:clamp(260px,46vw,440px);width:auto;max-width:86vw;object-fit:cover;display:block;border-radius:14px;border:6px solid var(--wood);background:#ddd}
+.gal figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(22,58,80,.88);color:var(--cream);font-weight:800;font-size:14px;padding:8px 12px;border-radius:10px}
+.galnav{display:flex;gap:8px;justify-content:flex-end;margin-top:4px}
+.galnav button{width:44px;height:44px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;font-weight:800}
+</style>
+<section class="band local" id="local"><div class="wrap">
+  <h2 class="sec-h">Conoce nuestro local</h2>
+  <p class="horario"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Horario:</b> Lunes a sábado de 10:30 a 14:00 y de 16:30 a 20:00. Domingo: local cerrado, solo delivery hasta las 16:00, previamente acordado por WhatsApp</span></p>
+  <p class="horario"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></svg><span><b>Medios de pago:</b> Efectivo, transferencia, y débito o crédito con máquina Mercado Pago</span></p>
+  <p class="small" style="font-size:15px;margin:0 0 14px">Para ver productos y precios, toca una categoría arriba: Perros, Gatos, Otras mascotas, Snacks, Arena, Aseo, Piscina, Huevos o Promociones. También puedes usar el buscador.</p>
+  <div class="gal" id="gal" tabindex="0" aria-label="Fotos del local">
+    <figure><img src="local-5.jpg" alt="Te esperamos en Av. Lo Narváez 5850, local 3, Olmué" width="1100" height="825" loading="lazy"><figcaption>Te esperamos en Av. Lo Narváez 5850, local 3, Olmué</figcaption></figure>
+    <figure><img src="local-2.jpg" alt="Alimento, arena y aseo para tu gato" width="825" height="1100" loading="lazy"><figcaption>Alimento, arena y aseo para tu gato</figcaption></figure>
+    <figure><img src="local-1.jpg" alt="Huevos frescos y alimento a granel" width="1100" height="619" loading="lazy"><figcaption>Huevos frescos y alimento a granel</figcaption></figure>
+    <figure><img src="local-3.jpg" alt="Papel higiénico y artículos de aseo" width="825" height="1100" loading="lazy"><figcaption>Papel higiénico y artículos de aseo</figcaption></figure>
+    <figure><img src="local-4.jpg" alt="Productos de aseo y cuidado personal" width="1100" height="825" loading="lazy"><figcaption>Productos de aseo y cuidado personal</figcaption></figure>
+  </div>
+  <div class="galnav"><button type="button" id="gPrev" aria-label="Foto anterior">‹</button><button type="button" id="gNext" aria-label="Foto siguiente">›</button></div>
+  <style>
+  .nos{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px clamp(16px,3vw,28px)}
+  .nos h3{margin:0 0 6px;font-size:22px}
+  .nos .lema{margin:0 0 16px;font-size:17px;line-height:1.5}
+  .vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+  .vals li{border-left:5px solid var(--sun);background:var(--bg);border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.45}
+  .vals b{display:block;font-size:16px;margin-bottom:2px}
+  </style>
+  <div class="nos" id="nosotros">
+    <h3>Quiénes somos</h3>
+    <p class="lema">Somos un almacén de mascotas de Olmué que nació del cariño por los animales. Nuestro compromiso es que encuentres en un solo lugar lo que tu mascota y tu casa necesitan, con atención de vecino, precios justos y la comodidad de pedir por WhatsApp.</p>
+    <ul class="vals">
+      <li><b>Cariño por los animales</b>Cada mascota es parte de la familia y la tratamos así.</li>
+      <li><b>Cercanía</b>Te atendemos como vecinos: te escuchamos y te aconsejamos.</li>
+      <li><b>Honestidad</b>Precios claros, sin letra chica, y productos que de verdad recomendamos.</li>
+      <li><b>Compromiso</b>Cumplimos lo que acordamos y tu pedido llega cuando te dijimos.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="catalogo"><div class="wrap">
+  <h2 class="sec-h" id="catTitle">Nuestros productos</h2>
+  <p class="small" id="qInfo" aria-live="polite" style="margin:8px 0 0"></p>
+  <div class="grid" id="grid"></div>
+  <div class="topwrap"><button type="button" class="toTop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Volver arriba</button></div>
+  </div></section>
+
+<style>
+.eggs{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eggs .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px;align-items:center}
+.eggs svg{width:100%;height:auto;max-height:260px}
+.etab{width:100%;border-collapse:collapse}
+.etab th{text-align:start;font-size:13px;color:var(--mute);padding:6px 8px;border-bottom:2px solid var(--line)}
+.etab td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.etab .q{font:800 20px/1.1 "Baloo 2",sans-serif}
+.etab .cell{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.etab .price{font-size:20px}
+.etab .btn{padding:8px 12px;min-height:40px;font-size:14px}
+@media(max-width:700px){.eggs .wrap{grid-template-columns:1fr}.eggs svg{max-height:160px}}
+</style>
+<section class="band eggs" id="huevos"><div class="wrap">
+  <svg viewBox="0 0 320 220" role="img" aria-label="Bandeja de huevos">
+    <ellipse cx="160" cy="200" rx="140" ry="12" fill="#000" opacity=".12"/>
+    <path d="M20 120 H300 L280 190 Q278 196 270 196 H50 Q42 196 40 190 Z" fill="#c9b48e"/>
+    <path d="M20 120 H300" stroke="#a8916a" stroke-width="6" stroke-linecap="round"/>
+    <g id="eggSvg"></g>
+  </svg>
+  <div>
+    <h2 class="sec-h">Huevos</h2>
+    <p class="small" style="margin:6px 0 10px">Elige la calidad y si los quieres por bandeja o por unidad.</p>
+    <table class="etab"><thead><tr><th>Calidad</th><th>Bandeja</th><th>Unidad</th></tr></thead><tbody id="eggRows"></tbody></table>
+    <div class="topwrap"><button type="button" class="toTop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Volver arriba</button></div>
+  </div>
+</div></section>
+
+<style>
+.dlg{position:fixed;inset:0;background:rgba(20,17,12,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:10}
+.dlg.open{display:flex}
+.sheet{background:var(--card);color:var(--ink);border-radius:20px;max-width:860px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.sheet .ph{background:#fff;display:flex;align-items:center}.sheet .ph img{width:100%;display:block}
+.sheet .bd{padding:22px;display:flex;flex-direction:column;gap:12px}
+.sheet h3{font-size:30px}
+.x{align-self:flex-end;background:transparent;border:2px solid var(--line);border-radius:999px;width:44px;height:44px;color:var(--ink);font-size:20px}
+.tabs{display:flex;gap:6px;border-bottom:2px solid var(--line);overflow-x:auto}
+.tab{background:transparent;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px 12px;min-height:44px;font-weight:800;color:var(--mute);white-space:nowrap}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--sun)}
+.pane ul{margin:0;padding-left:1.2em}.pane li{margin:4px 0}
+.pane table{width:100%;border-collapse:collapse}.pane td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}.pane td:first-child{color:var(--mute);width:42%}
+@media(max-width:600px){.sheet{grid-template-columns:1fr}.sheet .ph img{max-height:260px;object-fit:contain}}
+</style>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dTitle"><div class="sheet">
+  <div class="ph"><img id="dImg" alt=""></div>
+  <div class="bd">
+    <button class="x" id="dClose" aria-label="Cerrar">✕</button>
+    <span class="tag" id="dTag"></span>
+    <h3 id="dTitle"></h3>
+    <span class="price" id="dPrice" style="font-size:28px"></span>
+    <span class="granel" id="dGranel" hidden></span>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-t="desc" aria-selected="true">Descripción</button>
+      <button class="tab" role="tab" data-t="ben" aria-selected="false">Beneficios</button>
+      <button class="tab" role="tab" data-t="ficha" aria-selected="false">Ficha</button>
+    </div>
+    <div class="pane" id="dPane" role="tabpanel"></div>
+    <button class="btn" id="dAdd">Agregar al pedido</button>
+  </div>
+</div></div>
+
+<style>
+.cart{background:var(--wood-tex),#163a50;color:var(--cream);border-top:6px solid var(--wood)}
+.cart .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px}
+.cart h2{color:var(--sun)}
+.line{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #2f5a72}
+.line .n{flex:1}.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:40px;height:40px;border-radius:10px;border:2px solid #4b7a94;background:transparent;color:var(--cream);font-weight:800}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font-size:18px}
+.total .price{font-size:34px;color:var(--sun)}
+.cart textarea{width:100%;min-height:170px;border-radius:12px;border:2px solid #4b7a94;background:#0f2a3a;color:var(--cream);font:15px/1.5 Nunito,sans-serif;padding:12px}
+.cart .btn{background:var(--sun);color:var(--dark)}
+.cart a.btn{display:inline-flex;align-items:center;text-decoration:none;background:#25d366;color:#0b2b17}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.cart .small{color:#a9bcc4}
+@media(max-width:700px){.cart .wrap{grid-template-columns:1fr}}
+</style>
+<section class="cart band" id="pedido"><div class="wrap">
+  <div>
+    <h2 class="sec-h">Mi pedido</h2>
+    <div id="lines"></div>
+    <div class="total"><span>Total</span><span class="price" id="tot">$0</span></div>
+  </div>
+  <div>
+    <h3 style="font-size:22px;margin-bottom:8px">Mensaje para enviar</h3>
+    <textarea id="msg" readonly aria-label="Mensaje del pedido"></textarea>
+    <div class="acts"><button class="btn" id="copy">Copiar pedido</button><span id="wa"></span></div>
+    <p class="small" id="copied" aria-live="polite"></p>
+    <p class="small"><b>Medios de pago:</b> Efectivo, transferencia, y débito o crédito con máquina Mercado Pago. En los repartos puedes pagar antes por transferencia (te enviamos los datos por WhatsApp al confirmar tu pedido) o al recibir, en efectivo o con máquina.</p>
+    <p class="small">Reparto gratis por las tardes hasta 5 km a la redonda de nuestro local en Olmué. Si estás más lejos, te confirmamos el costo del despacho por WhatsApp.</p>
+  </div>
+</div></section>
+
+<style>
+.topwrap{display:flex;justify-content:center;margin-top:24px}
+.toTop{display:inline-flex;align-items:center;gap:8px;margin:0;min-height:46px;padding:10px 22px;border:0;border-radius:999px;background:var(--sun);color:#163a50;font:800 16px/1 "Baloo 2",Nunito,sans-serif;box-shadow:0 4px 0 rgba(0,0,0,.12)}
+.toTop:focus-visible{outline:3px solid var(--tom);outline-offset:3px}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:center}
+</style>
+<style>
+.fab{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:9;display:flex;align-items:center;gap:10px;
+ min-height:52px;padding:10px 20px;border:0;border-radius:999px;background:#25d366;color:#0b2b17;font:800 16px/1.1 "Baloo 2",Nunito,sans-serif;
+ box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .25s ease;white-space:nowrap}
+.fab:not(.show){visibility:hidden}
+.fab.show{transform:translate(-50%,0)}
+body.hasfab{padding-bottom:84px}
+.fab .n{background:#0b2b17;color:#fff;border-radius:999px;min-width:26px;height:26px;display:inline-grid;place-items:center;font-size:14px;padding:0 6px}
+.fab:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media(max-width:380px){.fab{font-size:15px;padding:10px 16px}}
+</style>
+<button type="button" class="fab" id="fab" aria-label="Ir a mi pedido para enviarlo por WhatsApp" tabindex="-1"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Enviar mi pedido <span class="n" id="fabN">0</span><span id="fabT"></span></button>
+<footer><img src="logo-sm.jpg" alt="El Bajón de las Mascotas" width="120" height="68" style="border-radius:8px;display:block;margin:0 auto 10px">Alimentación para tus mascotas · Precios en pesos chilenos<br>Pedidos por WhatsApp: <a href="https://wa.me/56993949468" target="_blank" rel="noopener" style="color:inherit;font-weight:800">+56 9 9394 9468</a><br>Medios de pago: <b>Efectivo, transferencia, y débito o crédito con máquina Mercado Pago</b><br>Horario: <b>Lunes a sábado de 10:30 a 14:00 y de 16:30 a 20:00. Domingo: local cerrado, solo delivery hasta las 16:00, previamente acordado por WhatsApp</b><br>Local: <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Lo+Narvaez+5850+local+3+Olmue+Chile" target="_blank" rel="noopener" style="color:inherit;font-weight:800">Avenida Lo Narváez 5850, local 3, Olmué</a><br>Reparto gratis por las tardes hasta 5 km a la redonda del local<br>Correo: <a href="mailto:Elbajondelasmascotas@gmail.com" style="color:inherit;font-weight:800;overflow-wrap:anywhere">Elbajondelasmascotas@gmail.com</a><br><a href="https://www.instagram.com/elbajon_delasmascotas/" target="_blank" rel="noopener" style="color:inherit;font-weight:800;display:inline-flex;align-items:center;gap:6px;min-height:44px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Síguenos en Instagram: @elbajon_delasmascotas</a></footer>
+
+<script>
+{
+// Número de WhatsApp con código de país, sin + ni espacios (ej: 56912345678). Vacío = no se muestra el botón.
+const WHATSAPP = '56993949468';
+const P = [
+  {id:'nomade', img:'nomade.jpg', tipo:'perro', marca:'Nómade', nombre:'Nómade Adulto razas medianas y grandes', peso:'20 kg', precio:40000, kg:2800,
+   desc:'Alimento premium chileno, completo y balanceado, para perros adultos de razas medianas y grandes. Su ingrediente principal es proteína de origen animal.',
+   ben:['Proteína de origen animal como ingrediente principal','Enriquecido con ácidos grasos Omega 3 y 6','Apoya el sistema inmune y la absorción de nutrientes','Ayuda a mantener músculos fuertes y sanos','Enriquecido con maqui y con extracto de quillay'],
+   ficha:[['Marca','Nómade Premium'],['Para','Perros adultos'],['Tamaño','Razas medianas y grandes'],['Formato','Saco 20 kg'],['Origen','Chile']]},
+  {id:'master', img:'masterdog.jpg', tipo:'perro', marca:'Master Dog', nombre:'Master Dog Adultos sabor carne', peso:'18 kg', precio:35500, kg:2400,
+   desc:'Alimento completo y balanceado para perros adultos, sabor carne, de la línea premium de Master Dog.',
+   ben:['Proteína de alta calidad, vitaminas y minerales','Fecas más firmes y con menos olor','Ayuda a mantener dientes sanos','Piel sana y pelaje brillante'],
+   ficha:[['Marca','Master Dog'],['Para','Perros adultos'],['Sabor','Carne'],['Formato','Saco 18 kg']]},
+  {id:'sabrokan', img:'sabrokan.jpg', tipo:'perro', marca:'Sabrokan', nombre:'Sabrokan Adulto sabor carne', peso:'25 kg', precio:32000, kg:1500,
+   desc:'Alimento completo para perros adultos, con sabrosas croquetas sabor carne y Omega Plus.',
+   ben:['Con Omega Plus','Piel sana y pelaje brillante','Huesos y dientes saludables','Mantención sana y en forma','Fecas firmes y con menos olor'],
+   ficha:[['Marca','Sabrokan'],['Para','Perros adultos'],['Sabor','Carne'],['Formato','Saco 25 kg']]},
+  {id:'masko', img:'masko.jpg', tipo:'perro', marca:'Masko!', nombre:'Masko! Adultos carne y cereales', peso:'25 kg', precio:31000, kg:1400,
+   desc:'Alimento completo y balanceado para perros adultos, sabor carne, con carne y cereales.',
+   ben:['Alimento completo y balanceado para perros adultos','Sabor carne con cereales','Saco grande de 25 kg, rinde por más tiempo'],
+   ficha:[['Marca','Masko!'],['Para','Perros adultos'],['Sabor','Carne y cereales'],['Formato','Saco 25 kg']]},
+  {id:'champion', img:'champion.jpg', tipo:'perro', marca:'Champion Dog', nombre:'Champion Dog Adulto medianos y grandes', peso:'18 kg', precio:30000, kg:2000,
+   desc:'Alimento completo para perros adultos de razas medianas y grandes (fase 2, de 1 a 6 años), con carne y pollo y 21% de proteínas.',
+   ben:['21% de proteínas','Omega 3 y 6 para piel sana y pelaje brillante','Huesos y dientes firmes','Ayuda a un sistema inmunológico fuerte','Calidad microbiológica y nutricional certificada por Favet'],
+   ficha:[['Marca','Champion Dog'],['Para','Perros adultos, 1 a 6 años'],['Tamaño','Razas medianas y grandes'],['Sabor','Carne y pollo'],['Proteínas','21%'],['Formato','Saco 18 kg']]},
+  {id:'appetit', img:'appetit.jpg', tipo:'perro', marca:'Appetit', nombre:'Appetit Adulto carne y avena', peso:'20 kg', precio:37000,
+   desc:'Alimento premium para perros adultos, con nueva fórmula de carne y avena, sabor a carne y 25% de proteína.',
+   ben:['25% de proteína','Nueva fórmula con carne y avena','Sin grasas trans','Sin colorantes ni saborizantes artificiales','Saco con cierre zipper fácil de abrir'],
+   ficha:[['Marca','Appetit'],['Línea','Premium'],['Para','Perros adultos'],['Sabor','Carne'],['Proteína','25%'],['Formato','Saco 20 kg']]},
+  {id:'championpeq', img:'champion-peq.jpg', tipo:'perro', marca:'Champion Dog', nombre:'Champion Dog Adulto minis y pequeños', peso:'18 kg', precio:30000, kg:2000,
+   desc:'Alimento completo para perros adultos de razas minis y pequeñas (fase 2), con carne y pollo, croquetas pequeñas y 23% de proteínas.',
+   ben:['23% de proteínas','Croquetas pequeñas, ideales para hocicos chicos','Omega 3 y 6 para piel sana y pelaje brillante','Huesos y dientes firmes','Ayuda a un sistema inmunológico fuerte'],
+   ficha:[['Marca','Champion Dog'],['Para','Perros adultos'],['Tamaño','Razas minis y pequeñas'],['Sabor','Carne y pollo'],['Proteínas','23%'],['Formato','Saco 18 kg']]},
+  {id:'masterpeq', img:'masterdog-peq.jpg', tipo:'perro', marca:'Master Dog', nombre:'Master Dog Adultos tamaños pequeños sabor carne', peso:'18 kg', precio:35500, kg:2400,
+   desc:'Alimento premium completo y balanceado para perros adultos de tamaños pequeños, desde el año de vida hasta los 9 años, con bocados pequeños sabor carne.',
+   ben:['Ahora con prebióticos','Bocados pequeños, fáciles de masticar','Vitaminas y minerales','Omega 3 para un pelaje brillante','Proteínas de alta calidad'],
+   ficha:[['Marca','Master Dog'],['Línea','Premium'],['Para','Perros adultos, 1 a 9 años'],['Tamaño','Razas pequeñas'],['Sabor','Carne'],['Formato','Saco 18 kg']]},
+  {id:'whiskas', img:'whiskas.jpg', tipo:'gato', marca:'Whiskas', nombre:'Whiskas Adultos sabor carne', peso:'10 kg', precio:32000, kg:3400,
+   desc:'Alimento para gatos adultos desde 1 año, sabor carne, con croquetas crujientes por fuera y rellenas por dentro.',
+   ben:['Para gatos adultos desde 1 año','Croquetas crujientes con relleno suave y sabroso','Sabor carne'],
+   ficha:[['Marca','Whiskas'],['Para','Gatos adultos, 1+ años'],['Sabor','Carne'],['Formato','Bolsa 10 kg']]},
+  {id:'whiskasgatitos', img:'whiskas-gatitos.jpg', tipo:'gato', marca:'Whiskas', nombre:'Whiskas Gatitos sabor carne y leche', peso:'10 kg', precio:37000,
+   desc:'Alimento para gatitos de 2 a 12 meses, sabor carne y leche, con croquetas pequeñas pensadas para sus bocas.',
+   ben:['Para gatitos de 2 a 12 meses','Croquetas pequeñas, fáciles de comer','Sabor carne y leche'],
+   ficha:[['Marca','Whiskas'],['Para','Gatitos de 2 a 12 meses'],['Sabor','Carne y leche'],['Formato','Bolsa 10 kg']]},
+  {id:'championcat', img:'championcat.jpg', tipo:'gato', marca:'Champion Cat', nombre:'Champion Cat Adultos sabor pescado', peso:'20 kg', precio:48000, kg:2500,
+   desc:'Alimento completo y balanceado para gatos adultos, sabor pescado, con 32% de proteína y sin colorantes artificiales.',
+   ben:['32% de proteína','Sin colorantes artificiales','Sabor pescado','Calidad certificada por Favet'],
+   ficha:[['Marca','Champion Cat'],['Para','Gatos adultos'],['Sabor','Pescado'],['Proteína','32%'],['Formato','Saco 20 kg']]},
+  {id:'championcatpollo', img:'championcat-pollo.jpg', tipo:'gato', marca:'Champion Cat', nombre:'Champion Cat Adulto sabor pollo', peso:'20 kg', precio:48000, kg:2500,
+   desc:'Alimento para gatos adultos, sabor pollo, con 32% de proteína y sin colorantes artificiales.',
+   ben:['32% de proteína','Con ovoproteína','Sin colorantes artificiales','Línea Total Protect','Sabor pollo'],
+   ficha:[['Marca','Champion Cat'],['Para','Gatos adultos'],['Sabor','Pollo'],['Proteína','32%'],['Formato','Saco 20 kg']]},
+  {id:'championcatcarne', img:'championcat-carne.jpg', tipo:'gato', marca:'Champion Cat', nombre:'Champion Cat Adulto sabor carne', peso:'20 kg', precio:48000, kg:2500,
+   desc:'Alimento completo y balanceado para gatos adultos sanos, sabor carne, con 32% de proteínas.',
+   ben:['32% de proteínas','Piel sana y pelaje saludable','Ayuda a un tracto urinario sano','Sistema inmunológico fuerte','Calidad certificada por Favet'],
+   ficha:[['Marca','Champion Cat'],['Para','Gatos adultos'],['Sabor','Carne'],['Proteínas','32%'],['Formato','Saco 20 kg']]},
+  {id:'catchow', img:'catchow.jpg', tipo:'gato', marca:'Cat Chow', nombre:'Cat Chow Adultos Deli Mix', peso:'19,5 kg', precio:75500,
+   desc:'Alimento 100% completo y balanceado de Purina para gatos adultos desde 1 año, Deli Mix, con Defense Plus+ y prebiótico natural.',
+   ben:['Con prebiótico natural','Piel y pelo saludables','Refuerza la protección del tracto urinario','Ayuda a reducir el cúmulo de sarro','Sin colorantes ni sabores artificiales'],
+   ficha:[['Marca','Purina Cat Chow'],['Para','Gatos adultos, desde 1 año'],['Variedad','Deli Mix'],['Fórmula','Defense Plus+'],['Formato','Bolsa 19,5 kg']]},
+  {id:'championcatgatitos', img:'championcat-gatitos.jpg', tipo:'gato', marca:'Champion Cat', nombre:'Champion Cat Gatitos sabor pollo', peso:'20 kg', precio:50500, kg:2700,
+   desc:'Alimento 100% completo y balanceado para gatitos de 1 a 12 meses, sabor pollo, con 36% de proteína, DHA y sin colorantes.',
+   ben:['36% de proteína','Con DHA para el desarrollo neurológico','Sano crecimiento y desarrollo muscular','Piel y pelaje saludables','Sin colorantes','Calidad certificada por Favet'],
+   ficha:[['Marca','Champion Cat'],['Para','Gatitos de 1 a 12 meses'],['Sabor','Pollo'],['Proteína','36%'],['Formato','Saco 20 kg']]},
+  {id:'catchowcarne', img:'catchow-carne.jpg', tipo:'gato', marca:'Cat Chow', nombre:'Cat Chow Adultos delicias sabor carne', peso:'19,5 kg', precio:78500, kg:4000,
+   desc:'Alimento 100% completo y balanceado de Purina para gatos adultos desde 1 año, delicias sabor carne, con Defense Plus+ y prebiótico natural.',
+   ben:['Con prebiótico natural','Piel y pelo saludables','Refuerza la protección del tracto urinario','Ayuda a reducir el cúmulo de sarro','Sin colorantes ni sabores artificiales'],
+   ficha:[['Marca','Purina Cat Chow'],['Para','Gatos adultos, desde 1 año'],['Sabor','Carne'],['Fórmula','Defense Plus+'],['Formato','Bolsa 19,5 kg']]},
+  {id:'catchowcarne2', img:'catchow-carne2.jpg', tipo:'gato', marca:'Cat Chow', nombre:'Cat Chow Adultos carne', peso:'8 kg', precio:29500,
+   desc:'Alimento 100% completo y balanceado de Purina para gatos adultos desde 1 año, sabor carne, con Defense Plus+ y prebiótico natural.',
+   ben:['Con prebiótico natural','Piel y pelo saludables','Refuerza la protección del tracto urinario','Ayuda a reducir el cúmulo de sarro','Sin colorantes ni sabores artificiales'],
+   ficha:[['Marca','Purina Cat Chow'],['Para','Gatos adultos, desde 1 año'],['Sabor','Carne'],['Fórmula','Defense Plus+'],['Formato','Bolsa 8 kg']]},
+  {id:'mastercat', img:'mastercat.jpg', tipo:'gato', marca:'Master Cat', nombre:'Master Cat Adultos sabor salmón', peso:'22 kg', precio:53500, kg:3000,
+   desc:'Alimento para gatos adultos, sabor salmón, con nueva fórmula de 32% de proteína.',
+   ben:['Nueva fórmula con 32% de proteína','Salud urinaria','Control de bolas de pelo','Pelaje sano y brillante','Sabor salmón'],
+   ficha:[['Marca','Master Cat'],['Para','Gatos adultos'],['Sabor','Salmón'],['Proteína','32%'],['Formato','Saco 22 kg']]},
+  {id:'specialcat', img:'specialcat.jpg', tipo:'gato', marca:'Special Cat', nombre:'Special Cat Premium Mix adultos', peso:'10 kg', precio:28800, kg:3000,
+   desc:'Alimento premium para gatos adultos, variedad mix, sin colorantes artificiales.',
+   ben:['Línea premium','Variedad mix para gatos adultos','Sin colorantes artificiales'],
+   ficha:[['Marca','Special Cat'],['Línea','Premium'],['Para','Gatos adultos'],['Variedad','Mix'],['Formato','Saco 10 kg']]},
+  {id:'sabrocat', img:'sabrocat.jpg', tipo:'gato', marca:'Sabrocat', nombre:'Sabrocat Adultos con pollo', peso:'20 kg', precio:37000, kg:2100,
+   desc:'Alimento completo y balanceado para gatos adultos, con pollo y Omega Plus.',
+   ben:['Con Omega Plus: Omega 3 y 6','25 vitaminas y minerales','Sin colorantes','Con prebióticos naturales','Completo y balanceado'],
+   ficha:[['Marca','Sabrocat'],['Para','Gatos adultos'],['Sabor','Pollo'],['Formato','Saco 20 kg']]},
+  {id:'nomadepeq', img:'nomade-peq.jpg', tipo:'perro', marca:'Nómade', nombre:'Nómade Adulto razas pequeñas', peso:'10 kg', precio:25500,
+   desc:'Alimento premium chileno, completo y balanceado, para perros adultos de razas pequeñas. Su ingrediente principal es proteína de origen animal.',
+   ben:['Proteína de origen animal como ingrediente principal','Enriquecido con ácidos grasos Omega 3 y 6','Apoya el sistema inmune y la absorción de nutrientes','Ayuda a mantener músculos fuertes y sanos','Enriquecido con maqui y con extracto de quillay'],
+   ficha:[['Marca','Nómade Premium'],['Para','Perros adultos'],['Tamaño','Razas pequeñas'],['Formato','Saco 10 kg'],['Origen','Chile']]},
+  {id:'championcachorro', img:'champion-cachorro.jpg', tipo:'perro', marca:'Champion Dog', nombre:'Champion Dog Cachorros medianos y grandes', peso:'18 kg', precio:30000, kg:1900,
+   desc:'Alimento completo para cachorros de razas medianas y grandes (fase 1), con carne y pollo y 26% de proteínas.',
+   ben:['26% de proteínas','Con carne y pollo','Línea Total Protect para un crecimiento sano','Calidad certificada por Favet'],
+   ficha:[['Marca','Champion Dog'],['Para','Cachorros (fase 1)'],['Tamaño','Razas medianas y grandes'],['Sabor','Carne y pollo'],['Proteínas','26%'],['Formato','Saco 18 kg']]},
+  {id:'mastercachorro', img:'masterdog-cachorro.jpg', tipo:'perro', marca:'Master Dog', nombre:'Master Dog Cachorros medianos y grandes', peso:'18 kg', precio:35500, kg:2400,
+   desc:'Alimento premium totalmente balanceado para cachorros de tamaños medianos y grandes, desde el destete hasta los 18 meses, sabor carne y leche.',
+   ben:['Crecimiento sano y protegido','Con prebióticos','Calcio y fósforo para huesos y dientes','Con DHA para el desarrollo cognitivo','Sabor carne y leche'],
+   ficha:[['Marca','Master Dog'],['Línea','Premium'],['Para','Cachorros, del destete a 18 meses'],['Tamaño','Medianos y grandes'],['Sabor','Carne y leche'],['Formato','Saco 18 kg']]},
+  {id:'sobremastercatatun', img:'snack-mastercat-atun.jpg', tipo:'snack', marca:'Master Cat', nombre:'Master Cat sobre Adultos sabor atún', peso:'85 g', precio:750,
+   desc:'Trocitos jugosos en salsa para gatos adultos, sabor atún, en sobre de 85 g.',
+   ben:['Trocitos jugosos en salsa','Con Omega 3','Con taurina','Con proteínas','Nutre e hidrata'],
+   ficha:[['Marca','Master Cat'],['Para','Gatos adultos'],['Sabor','Atún'],['Formato','Sobre 85 g']]},
+  {id:'sobremastercatsenior', img:'snack-mastercat-senior.jpg', tipo:'snack', marca:'Master Cat', nombre:'Master Cat sobre Senior sabor pollo', peso:'85 g', precio:750,
+   desc:'Trocitos jugosos en salsa para gatos senior, sabor pollo, en sobre de 85 g.',
+   ben:['Proteínas para el cuidado de los músculos','Colágeno para las articulaciones','Con Omega 3','Nutre e hidrata'],
+   ficha:[['Marca','Master Cat'],['Para','Gatos senior'],['Sabor','Pollo'],['Formato','Sobre 85 g']]},
+  {id:'latachampioncat', img:'snack-championcat-pate.jpg', tipo:'snack', marca:'Champion Cat', nombre:'Champion Cat lata paté sabor carne', peso:'315 g', precio:1900,
+   desc:'Receta de paté sabor carne para gatos adultos, en lata de 315 g.',
+   ben:['Receta de paté','Sabor carne','Para gatos adultos'],
+   ficha:[['Marca','Champion Cat'],['Para','Gatos adultos'],['Sabor','Carne'],['Formato','Lata 315 g']]},
+  {id:'sobrewhiskas', img:'snack-whiskas-sobre.jpg', tipo:'snack', marca:'Whiskas', nombre:'Whiskas sobre Adulto pollo en salsa', peso:'85 g', precio:750,
+   desc:'Alimento húmedo para gatos adultos desde 1 año, sabor pollo en salsa, en sobre de 85 g.',
+   ben:['Para gatos adultos desde 1 año','Sabor pollo en salsa'],
+   ficha:[['Marca','Whiskas'],['Para','Gatos adultos, 1+ años'],['Sabor','Pollo en salsa'],['Formato','Sobre 85 g']]},
+  {id:'churu', promo:{n:2,p:1500}, img:'snack-churu.jpg', tipo:'snack', marca:'Inaba', nombre:'Churu Inaba sabor pollo', peso:'1 tubo', precio:800,
+   desc:'Snack cremoso para gatos Churu de Inaba, receta de pollo. Se vende por tubo.',
+   ben:['Snack cremoso irresistible para gatos','Receta de pollo','Se vende por unidad'],
+   ficha:[['Marca','Inaba Churu'],['Para','Gatos'],['Sabor','Pollo'],['Formato','1 tubo']]},
+  {id:'latapedigree', img:'snack-pedigree-lata.jpg', tipo:'snack', marca:'Pedigree', nombre:'Pedigree lata Adulto paté sabor carne', peso:'280 g', precio:1900,
+   desc:'Alimento húmedo para perros adultos, paté sabor carne, en lata de 280 g.',
+   ben:['Paté sabor carne','Para perros adultos'],
+   ficha:[['Marca','Pedigree'],['Para','Perros adultos'],['Sabor','Carne'],['Formato','Lata 280 g']]},
+  {id:'sobrepedigree', img:'snack-pedigree-sobre.jpg', tipo:'snack', marca:'Pedigree', nombre:'Pedigree sobre Adulto pollo en salsa', peso:'100 g', precio:750,
+   desc:'Alimento húmedo para perros adultos, sabor pollo en salsa, con ingredientes naturales, en sobre de 100 g.',
+   ben:['Sabor pollo en salsa','Con ingredientes naturales','Para perros adultos'],
+   ficha:[['Marca','Pedigree'],['Para','Perros adultos'],['Sabor','Pollo en salsa'],['Formato','Sobre 100 g']]},
+  {id:'misifus20', img:'arena-misifus-20.jpg', tipo:'aseo', marca:'Misifus', nombre:'Misifus arena aroma lavanda 20 kg', peso:'20 kg / 25 L', precio:15900,
+   desc:'Arena sanitaria aglutinante para gatos, aroma lavanda, en saco de 20 kg con 25 litros de absorción.',
+   ben:['Arena aglutinante: forma grumos sólidos fáciles de retirar','Durable y de alto rendimiento','Suave para las patitas de tu gato','Aroma lavanda'], ficha:[['Marca','Misifus'],['Tipo','Arena sanitaria aglutinante'],['Aroma','Lavanda'],['Formato','20 kg / 25 L']]},
+  {id:'misifus4', img:'arena-misifus-4.jpg', tipo:'aseo', marca:'Misifus', nombre:'Misifus arena aroma lavanda 4 kg', peso:'4 kg / 5 L', precio:4000,
+   desc:'Arena sanitaria aglutinante para gatos, aroma lavanda, en bolsa de 4 kg con 5 litros de absorción.',
+   ben:['Arena aglutinante: forma grumos sólidos fáciles de retirar','Durable y de alto rendimiento','Suave para las patitas de tu gato','Aroma lavanda'], ficha:[['Marca','Misifus'],['Tipo','Arena sanitaria aglutinante'],['Aroma','Lavanda'],['Formato','4 kg / 5 L']]},
+  {id:'misifus2', img:'arena-misifus-2.jpg', tipo:'aseo', marca:'Misifus', nombre:'Misifus arena aroma lavanda 2 kg', peso:'2 kg', precio:2500,
+   desc:'Arena sanitaria aglutinante para gatos, aroma lavanda, en bolsa de 2 kg.',
+   ben:['Arena aglutinante: forma grumos sólidos fáciles de retirar','Durable y de alto rendimiento','Suave para las patitas de tu gato','Aroma lavanda'], ficha:[['Marca','Misifus'],['Tipo','Arena sanitaria aglutinante'],['Aroma','Lavanda'],['Formato','2 kg']]},
+  {id:'topk9arena', oferta:true, antes:14000, img:'arena-topk9.jpg', tipo:'aseo', marca:'Top-K9', nombre:'Top-K9 arena aroma sakura', peso:'10 kg / 15 L', precio:9000,
+   desc:'Arena sanitaria aglutinante Top-K9 Selection para gatos, aroma sakura, con control de amoníaco.',
+   ben:['Control de amoníaco (olores)','Ayuda a eliminar virus, hongos y bacterias','Aglutina en 3 segundos','Aroma sakura'],
+   ficha:[['Marca','Top-K9 Selection'],['Tipo','Arena sanitaria aglutinante'],['Aroma','Sakura'],['Formato','10 kg / 15 L']]},
+  {id:'turbo10', img:'arena-turbo-10.jpg', tipo:'aseo', marca:'Turbo Clean', nombre:'Turbo Clean arena carbón activado lavanda 10 kg', peso:'10 kg / 12,5 L', precio:16500,
+   desc:'Arena sanitaria aglutinante con carbón activado y fórmula odor control, aroma lavanda.',
+   ben:['Con carbón activado para controlar olores','99% libre de polvo','Aglutina en 8 segundos','Mayor duración y rendimiento','Aroma lavanda'],
+   ficha:[['Marca','Turbo Clean'],['Tipo','Arena aglutinante con carbón activado'],['Aroma','Lavanda'],['Formato','10 kg / 12,5 L']]},
+  {id:'turbo2', img:'arena-turbo-2.jpg', tipo:'aseo', marca:'Turbo Clean', nombre:'Turbo Clean arena aroma lavanda 2 kg', peso:'2 kg', precio:2500,
+   desc:'Arena sanitaria aglutinante para gatos, aroma lavanda, en bolsa de 2 kg.',
+   ben:['Gran poder aglutinante','Súper absorbente','Libre de polvo','Control de olores','Aroma lavanda'],
+   ficha:[['Marca','Turbo Clean'],['Tipo','Arena sanitaria aglutinante'],['Aroma','Lavanda'],['Formato','2 kg']]},
+  {id:'turbomoka', img:'arena-turbo-moka.jpg', tipo:'aseo', marca:'Turbo Clean', nombre:'Turbo Clean arena aroma café moka 4 kg', peso:'4 kg / 5 L', precio:4700,
+   desc:'Arena sanitaria aglutinante Turbo Clean para gatos, aroma café moka, en bolsa de 4 kg.',
+   ben:['Con carbón activado, fórmula odor control','99% libre de polvo','Aglutina en 8 segundos','Mayor duración y rendimiento','Aroma café moka'],
+   ficha:[['Marca','Turbo Clean'],['Tipo','Arena sanitaria aglutinante'],['Aroma','Café moka'],['Formato','4 kg']]},
+  {id:'latachampioncatpollo', img:'snack-championcat-pate-pollo.jpg', tipo:'snack', marca:'Champion Cat', nombre:'Champion Cat lata paté sabor pollo', peso:'315 g', precio:1900,
+   desc:'Receta de paté sabor pollo para gatos adultos, en lata de 315 g.',
+   ben:['Receta de paté','Sabor pollo','Para gatos adultos'],
+   ficha:[['Marca','Champion Cat'],['Para','Gatos adultos'],['Sabor','Pollo'],['Formato','Lata 315 g']]},
+  {id:'latapedigreecachorro', img:'snack-pedigree-cachorro.jpg', tipo:'snack', marca:'Pedigree', nombre:'Pedigree lata Cachorro paté carne y pollo', peso:'280 g', precio:1900,
+   desc:'Alimento húmedo 100% completo y balanceado para cachorros, paté sabor carne y pollo, con ingredientes naturales, en lata de 280 g.',
+   ben:['Para cachorros en crecimiento','Paté sabor carne y pollo','Con ingredientes naturales','100% completo y balanceado'],
+   ficha:[['Marca','Pedigree'],['Para','Cachorros'],['Sabor','Carne y pollo'],['Formato','Lata 280 g']]},
+  {id:'tenag', oferta:true, antes:17974, img:'aseo-tena-g.jpg', tipo:'limpieza', marca:'TENA', nombre:'TENA Pants Ultra Protect talla G', peso:'16 unidades', precio:4990,
+   desc:'Ropa interior desechable TENA Pants Ultra Protect para incontinencia moderada a abundante, talla G, paquete de 16 unidades.',
+   ben:['Para incontinencia moderada a abundante','Con ProSkin, que cuida y protege la piel','Se usa como ropa interior','Talla G'],
+   ficha:[['Marca','TENA'],['Tipo','Ropa interior desechable'],['Talla','G'],['Contenido','16 unidades']]},
+  {id:'nomadesenior', img:'nomade-senior.jpg', tipo:'perro', marca:'Nómade', nombre:'Nómade Senior razas medianas y grandes', peso:'15 kg', precio:36000, kg:2700,
+   desc:'Alimento premium chileno, completo y balanceado, para perros senior de razas medianas y grandes. Su ingrediente principal es proteína de origen animal.',
+   ben:['Pensado para perros senior','Para razas medianas y grandes','Proteína de origen animal como ingrediente principal','Alimento completo y balanceado'],
+   ficha:[['Marca','Nómade Premium'],['Para','Perros senior'],['Tamaño','Razas medianas y grandes'],['Formato','Saco 15 kg'],['Origen','Chile']]},
+  {id:'braveryminisenior', img:'bravery-mini-senior.jpg', tipo:'perro', marca:'Bravery', nombre:'Bravery Herring Mini Senior razas pequeñas', peso:'2 kg', precio:24990,
+   desc:'Alimento super premium completo para perros senior de razas pequeñas, con arenque (herring), libre de granos y 100% natural.',
+   ben:['Super premium, libre de granos (grain free)','100% natural','Proteína animal de arenque','Antioxidantes naturales','Hipoalergénico y libre de gluten'],
+   ficha:[['Marca','Bravery'],['Para','Perros senior'],['Tamaño','Razas pequeñas (mini)'],['Sabor','Arenque (herring)'],['Formato','Saco 2 kg']]},
+  {id:'braveryminiadult', img:'bravery-mini-adult.jpg', tipo:'perro', marca:'Bravery', nombre:'Bravery Herring Mini Adult razas pequeñas', peso:'7 kg', precio:59990,
+   desc:'Alimento super premium completo para perros adultos de razas pequeñas, con arenque (herring) como única proteína animal, libre de granos y 100% natural.',
+   ben:['Super premium, libre de granos (grain free)','Monoproteico: arenque como proteína animal','Hipoalergénico y libre de gluten','Antioxidantes naturales','100% natural'],
+   ficha:[['Marca','Bravery'],['Para','Perros adultos'],['Tamaño','Razas pequeñas (mini)'],['Sabor','Arenque (herring)'],['Formato','Saco 7 kg']]},
+  {id:'latachampioncatpescado', img:'snack-championcat-pate-pescado.jpg', tipo:'snack', marca:'Champion Cat', nombre:'Champion Cat lata paté sabor pescado', peso:'315 g', precio:1900,
+   desc:'Receta de paté sabor pescado para gatos adultos, en lata de 315 g.',
+   ben:['Receta de paté','Sabor pescado','Para gatos adultos'],
+   ficha:[['Marca','Champion Cat'],['Para','Gatos adultos'],['Sabor','Pescado'],['Formato','Lata 315 g']]},
+  {id:'latawhiskas', img:'snack-whiskas-lata.jpg', tipo:'snack', marca:'Whiskas', nombre:'Whiskas lata Adulto carne en salsa', peso:'290 g', precio:1900,
+   desc:'Alimento húmedo para gatos adultos desde 1 año, sabor carne en salsa, en lata de 290 g.',
+   ben:['Para gatos adultos desde 1 año','Sabor carne en salsa'],
+   ficha:[['Marca','Whiskas'],['Para','Gatos adultos, 1+ años'],['Sabor','Carne en salsa'],['Formato','Lata 290 g']]},
+  {id:'caciqueadulto', img:'cacique-adulto.jpg', tipo:'perro', marca:'Cacique Nahuel', nombre:'Cacique Nahuel Adultos', peso:'22 kg', precio:30000,
+   desc:'Alimento para perros adultos Cacique Nahuel, con 21% de proteína, en saco de 22 kg.',
+   ben:['21% de proteína','Para perros adultos','Saco de 22 kg (trae 2 kg extra gratis)'],
+   ficha:[['Marca','Cacique Nahuel'],['Para','Perros adultos'],['Proteína','21%'],['Formato','Saco 22 kg']]},
+  {id:'masterpollo', img:'masterdog-pollo.jpg', tipo:'perro', marca:'Master Dog', nombre:'Master Dog Adultos sabor pollo', peso:'18 kg', precio:35500, kg:2400,
+   desc:'Alimento premium completo y balanceado para perros adultos, sabor pollo.',
+   ben:['Proteína de alta calidad, vitaminas y minerales','Fecas firmes y con menos olor','Ayuda a mantener dientes sanos','Piel sana y pelaje brillante'],
+   ficha:[['Marca','Master Dog'],['Línea','Premium'],['Para','Perros adultos'],['Sabor','Pollo'],['Formato','Saco 18 kg']]},
+  {id:'maskogatos', img:'masko-gatos.jpg', tipo:'gato', marca:'Masko!', nombre:'Masko! Gatos y gatitos', peso:'22 kg', precio:38900, kg:1800,
+   desc:'Alimento Masko! para gatos y gatitos, sabor atún, en saco de 22 kg.',
+   ben:['Para gatos y gatitos','Sabor atún','Saco grande de 22 kg'],
+   ficha:[['Marca','Masko!'],['Para','Gatos y gatitos'],['Sabor','Atún'],['Formato','Saco 22 kg']]},
+  {id:'specialdogjunior', img:'specialdog-junior.jpg', tipo:'perro', marca:'Special Dog', nombre:'Special Dog Junior sabor carne', peso:'20 kg', precio:50500, kg:2700,
+   desc:'Alimento premium completo para cachorros (junior), sabor carne, sin colorantes artificiales.',
+   ben:['Línea premium','Para cachorros (junior)','Sabor carne','Sin colorantes artificiales'],
+   ficha:[['Marca','Special Dog'],['Línea','Premium'],['Para','Cachorros (junior)'],['Sabor','Carne'],['Formato','Saco 20 kg']]},
+  {id:'rodeo', img:'snack-pedigree-rodeo.jpg', tipo:'snack', marca:'Pedigree', nombre:'Pedigree Rodeo snack sabor carne', peso:'70 g (4 unidades)', precio:1500,
+   desc:'Snack irresistible para perros Pedigree Rodeo, sabor carne, con fibra y calcio. Trae 4 unidades (70 g).',
+   ben:['Snack irresistible para perros','Sabor carne','Con fibra y calcio','4 unidades por paquete'],
+   ficha:[['Marca','Pedigree'],['Para','Perros adultos'],['Sabor','Carne'],['Formato','4 unidades (70 g)']]},
+  {id:'dentastix', img:'snack-dentastix.jpg', tipo:'snack', marca:'Pedigree', nombre:'Pedigree Dentastix perro grande', peso:'7 unidades (270 g)', precio:3500,
+   desc:'Snack dental Pedigree Dentastix de triple acción para el cuidado oral diario de perros adultos de razas grandes (más de 25 kg). Trae 7 unidades (270 g).',
+   ben:['Cuidado oral diario','Snack dental de triple acción','Para perros adultos de razas grandes, más de 25 kg','7 unidades por paquete'],
+   ficha:[['Marca','Pedigree'],['Para','Perros adultos de razas grandes (25 kg o más)'],['Tipo','Snack dental'],['Formato','7 unidades (270 g)']]},
+  {id:'dentastixpeq', img:'snack-dentastix-peq.jpg', tipo:'snack', marca:'Pedigree', nombre:'Pedigree Dentastix perro pequeño', peso:'3 barras', precio:1800,
+   desc:'Snack dental Pedigree Dentastix de triple acción para perros pequeños de 5 a 10 kg. Trae 3 barras.',
+   ben:['Snack dental de triple acción','Para perros pequeños de 5 a 10 kg','3 barras por paquete'],
+   ficha:[['Marca','Pedigree'],['Para','Perros pequeños (5 a 10 kg)'],['Tipo','Snack dental'],['Formato','3 barras']]},
+  {id:'catssnack', img:'snack-catssnack.jpg', tipo:'snack', marca:'Marben Pets', nombre:'Cats Snack galletas rellenas pollo con camarón', peso:'80 g', precio:1800,
+   desc:'Galletas rellenas para gatos Cats Snack de Marben Pets, sabor pollo con camarón, en caja de 80 g.',
+   ben:['Galletas rellenas para gatos','Sabor pollo con camarón','Caja de 80 g'],
+   ficha:[['Marca','Marben Pets'],['Para','Gatos'],['Sabor','Pollo con camarón'],['Formato','Caja 80 g']]},
+  {id:'braveryseniorcat', img:'bravery-senior-cat.jpg', tipo:'gato', marca:'Bravery', nombre:'Bravery Herring Senior Cat', peso:'7 kg', precio:60990,
+   desc:'Alimento super premium completo para gatos senior de más de 8 años, con arenque (herring), libre de granos y 100% natural.',
+   ben:['Para gatos senior de más de 8 años','Super premium, libre de granos (grain free)','Proteína animal de arenque','Antioxidantes naturales','Hipoalergénico y libre de gluten'],
+   ficha:[['Marca','Bravery'],['Para','Gatos senior (+8 años)'],['Sabor','Arenque (herring)'],['Formato','Saco 7 kg']]},
+  {id:'braveryadultcat', img:'bravery-adult-cat.jpg', tipo:'gato', marca:'Bravery', nombre:'Bravery Chicken Adult Cat', peso:'2 kg', precio:21990,
+   desc:'Alimento super premium completo para gatos adultos, con pollo (chicken), libre de granos y 100% natural.',
+   ben:['Super premium, libre de granos (grain free)','100% natural','Proteína animal de pollo','Antioxidantes naturales','Hipoalergénico y libre de gluten'],
+   ficha:[['Marca','Bravery'],['Para','Gatos adultos'],['Sabor','Pollo (chicken)'],['Formato','Saco 2 kg']]},
+  {id:'braverysalmonmini', img:'bravery-salmon-mini.jpg', tipo:'perro', marca:'Bravery', nombre:'Bravery Salmon Mini Adult razas pequeñas', peso:'2 kg', precio:22990,
+   desc:'Alimento super premium completo para perros adultos de razas pequeñas, con salmón, libre de granos y 100% natural.',
+   ben:['Super premium, libre de granos (grain free)','100% natural','Proteína animal de salmón','Antioxidantes naturales','Hipoalergénico y libre de gluten'],
+   ficha:[['Marca','Bravery'],['Para','Perros adultos'],['Tamaño','Razas pequeñas (mini)'],['Sabor','Salmón'],['Formato','Saco 2 kg']]},
+  {id:'canaimaviruta', img:'otras-canaima-viruta.jpg', tipo:'otras', marca:'Canaima', nombre:'Canaima Viruta Dormilón cama para roedores', peso:'1,5 kg', precio:2300,
+   desc:'Viruta Dormilón de Canaima: cama para roedores y pequeñas mascotas con twist de papel, en bolsa de 1,5 kg.',
+   ben:['Cama para roedores y pequeñas mascotas','Con twist de papel','Ideal para conejos, hámsters, hurones y similares','Bolsa de 1,5 kg'],
+   ficha:[['Marca','Canaima'],['Para','Roedores y pequeñas mascotas'],['Tipo','Viruta / cama'],['Formato','1,5 kg']]},
+  {id:'canaimapino', img:'otras-canaima-pino.jpg', tipo:'otras', marca:'Canaima', nombre:'Canaima Viruta de Pino cama para roedores', peso:'800 g', precio:2100,
+   desc:'Viruta de pino Canaima: cama para roedores y pequeñas mascotas, en paquete de 800 g.',
+   ben:['Cama de viruta de pino','Para roedores y pequeñas mascotas','Ideal para conejos, cobayos, hámsters y similares','Paquete de 800 g'],
+   ficha:[['Marca','Canaima'],['Para','Roedores y pequeñas mascotas'],['Tipo','Viruta de pino'],['Formato','800 g']]},
+  {id:'alfalfa', img:'otras-alfalfa.jpg', tipo:'otras', marca:'Tropifit', nombre:'Tropifit Naturals alfalfa granulada', peso:'600 g', precio:4200,
+   desc:'Alfalfa granulada Tropifit Naturals para roedores y conejos, en bolsa de 600 g.',
+   ben:['Para roedores y conejos','Rica en fibra dietética','Fuente de proteínas vegetales','Bolsa de 600 g'],
+   ficha:[['Marca','Tropifit Naturals'],['Para','Roedores y conejos'],['Tipo','Alfalfa granulada'],['Formato','600 g']]},
+  {id:'timothy', img:'otras-timothy.jpg', tipo:'otras', marca:'Tropifit', nombre:'Tropifit Naturals hierba de Timothy granulada', peso:'600 g', precio:3000,
+   desc:'Hierba de Timothy granulada Tropifit Naturals para roedores y conejos, en bolsa de 600 g.',
+   ben:['Para roedores y conejos','Rica en fibra dietética','Fuente de zinc y magnesio','Bolsa de 600 g'],
+   ficha:[['Marca','Tropifit Naturals'],['Para','Roedores y conejos'],['Tipo','Hierba de Timothy granulada'],['Formato','600 g']]},
+  {id:'mazurierizo', img:'otras-mazuri-erizo.jpg', tipo:'otras', marca:'Mazuri', nombre:'Mazuri alimento para erizos (Hedgehog Diet)', peso:'500 g', precio:8500,
+   desc:'Alimento Mazuri Hedgehog Diet para erizos, diseñado para todas sus etapas de vida.',
+   ben:['Para erizos en todas sus etapas de vida','Alto en proteína y en fibra','Con vitamina E y ácidos grasos Omega 3','Sin sabores artificiales agregados'],
+   ficha:[['Marca','Mazuri'],['Para','Erizos'],['Etapa','Todas las etapas de vida'],['Formato','500 g']]},
+  {id:'hojuelaspeces', img:'otras-hojuelas.jpg', tipo:'otras', marca:'', nombre:'Alimento en hojuelas para peces', peso:'30 g', precio:700,
+   desc:'Alimento en hojuelas para peces de acuario, vendido en porciones de 30 g.',
+   ben:['Alimento en hojuelas para peces','Porción de 30 g'],
+   ficha:[['Para','Peces'],['Tipo','Hojuelas'],['Formato','30 g']]},
+  {id:'pellettortuga', img:'otras-pellet-tortuga.jpg', tipo:'otras', marca:'', nombre:'Alimento en pellet para tortugas', peso:'30 g', precio:700,
+   desc:'Alimento en pellet para tortugas, vendido en porciones de 30 g.',
+   ben:['Alimento en pellet para tortugas','Porción de 30 g'],
+   ficha:[['Para','Tortugas'],['Tipo','Pellet'],['Formato','30 g']]},
+  {id:'asanpetit', img:'otras-asan-petit.jpg', tipo:'otras', marca:'Asan', nombre:'Asan Petit lecho ecológico para roedores', peso:'5 L', precio:3000,
+   desc:'Lecho ecológico Asan Petit para roedores pequeños como hámsters, en bolsa de 5 litros.',
+   ben:['Lecho ecológico','Para roedores pequeños (hámsters y similares)','Bolsa de 5 litros'],
+   ficha:[['Marca','Asan'],['Para','Roedores pequeños'],['Tipo','Lecho ecológico'],['Formato','5 L']]},
+  {id:'championhamster', img:'otras-champion-hamster.jpg', tipo:'otras', marca:'Champion Mini Pets', nombre:'Champion Mini Pets alimento para hámster y gerbos', peso:'500 g', precio:2100,
+   desc:'Alimento Champion Mini Pets para hámsters y gerbos, en bolsa de 500 g.',
+   ben:['Para hámsters y gerbos','Favorece la digestión','Piel sana y pelaje brillante','Bolsa de 500 g'],
+   ficha:[['Marca','Champion Mini Pets'],['Para','Hámsters y gerbos'],['Formato','500 g']]},
+  {id:'caciquegatos', img:'cacique-gatos.jpg', tipo:'gato', marca:'Cacique Nahuel', nombre:'Cacique Nahuel Gatos sabor pescado', peso:'17 kg', precio:36500, kg:2600,
+   desc:'Alimento para gatos Cacique Nahuel, sabor pescado, con 28% de proteína, en saco de 17 kg.',
+   ben:['28% de proteína','Sabor pescado','Saco de 17 kg (trae 2 kg extra gratis)'],
+   ficha:[['Marca','Cacique Nahuel'],['Para','Gatos'],['Sabor','Pescado'],['Proteína','28%'],['Formato','Saco 17 kg']]},
+  {id:'rolavalozas', img:'aseo-ro-lavalozas.jpg', tipo:'limpieza', marca:'RO', nombre:'RO lavalozas concentrado limón', peso:'5 L', precio:5500,
+   desc:'Lavalozas concentrado RO aroma limón, en bidón de 5 litros.',
+   ben:['Lavalozas concentrado','Aroma limón','Eco friendly, con materias primas biodegradables','Bidón de 5 litros'],
+   ficha:[['Marca','RO'],['Tipo','Lavalozas concentrado'],['Aroma','Limón'],['Formato','5 L']]},
+  {id:'dontito', img:'aseo-don-tito.jpg', tipo:'limpieza', marca:'Don Tito', nombre:'Don Tito cera pintura Premium roja', peso:'5 L', precio:6200,
+   desc:'Cera pintura Don Tito Premium color rojo para pisos, en bidón de 5 litros.',
+   ben:['Cera pintura para pisos','Color rojo','Línea Premium','Bidón de 5 litros'],
+   ficha:[['Marca','Don Tito'],['Tipo','Cera pintura para pisos'],['Color','Rojo'],['Formato','5 L']]},
+  {id:'biofrescura', img:'aseo-bio-frescura.jpg', tipo:'limpieza', marca:'Bio Frescura', nombre:'Bio Frescura detergente líquido concentrado', peso:'3 L', precio:5600,
+   desc:'Detergente líquido concentrado Bio Frescura para ropa blanca y de color, limpieza profunda con bioenzimas, en botella de 3 litros.',
+   ben:['Limpieza profunda para ropa blanca y de color','Con bioenzimas para remover manchas','Hipoalergénico','Fórmula biodegradable','Libre de crueldad animal'],
+   ficha:[['Marca','Bio Frescura'],['Tipo','Detergente líquido concentrado'],['Para','Ropa blanca y de color'],['Formato','3 L']]},
+  {id:'flashmorado', img:'aseo-flash-morado.jpg', tipo:'limpieza', marca:'Flash', nombre:'Flash Matic Premium detergente perlas activas morado', peso:'5 L', precio:3450,
+   desc:'Detergente Flash Matic Premium con perlas activas, color morado, en bidón de 5 litros. Remueve manchas y suaviza la ropa con un agradable aroma.',
+   ben:['Detergente con perlas activas','Remueve manchas y suaviza la ropa','Deja un agradable aroma','Bidón de 5 litros'], ficha:[['Marca','Flash'],['Tipo','Detergente líquido con perlas activas'],['Color','Morado'],['Formato','5 L']]},
+  {id:'flashazul', img:'aseo-flash-azul.jpg', tipo:'limpieza', marca:'Flash', nombre:'Flash Matic Premium detergente perlas activas azul', peso:'5 L', precio:3450,
+   desc:'Detergente Flash Matic Premium con perlas activas, color azul, en bidón de 5 litros. Remueve manchas y suaviza la ropa con un agradable aroma.',
+   ben:['Detergente con perlas activas','Remueve manchas y suaviza la ropa','Deja un agradable aroma','Bidón de 5 litros'], ficha:[['Marca','Flash'],['Tipo','Detergente líquido con perlas activas'],['Color','Azul'],['Formato','5 L']]},
+  {id:'rolavado', img:'aseo-ro-lavado.jpg', tipo:'limpieza', marca:'RO', nombre:'RO Lavado Inteligente detergente líquido', peso:'5 L', precio:3500,
+   desc:'Detergente líquido RO Lavado Inteligente para ropa blanca y de color, en bidón de 5 litros.',
+   ben:['Detergente líquido','Para ropa blanca y de color','Bidón de 5 litros'],
+   ficha:[['Marca','RO'],['Tipo','Detergente líquido'],['Para','Ropa blanca y de color'],['Formato','5 L']]},
+  {id:'flashrosado', img:'aseo-flash-rosado.jpg', tipo:'limpieza', marca:'Flash', nombre:'Flash Matic Premium detergente perlas activas rosado', peso:'5 L', precio:3450,
+   desc:'Detergente Flash Matic Premium con perlas activas, color rosado, en bidón de 5 litros. Remueve manchas y suaviza la ropa con un agradable aroma.',
+   ben:['Detergente con perlas activas','Remueve manchas y suaviza la ropa','Deja un agradable aroma','Bidón de 5 litros'], ficha:[['Marca','Flash'],['Tipo','Detergente líquido con perlas activas'],['Color','Rosado'],['Formato','5 L']]},
+  {id:'donarosa', img:'aseo-dona-rosa.jpg', tipo:'limpieza', marca:'Doña Rosa', nombre:'Doña Rosa lavaloza concentrado aroma limón', peso:'5 L', precio:4500,
+   desc:'Lavaloza concentrado Doña Rosa aroma limón, en bidón de 5 litros.',
+   ben:['Lavaloza concentrado','Aroma limón','Bidón de 5 litros'],
+   ficha:[['Marca','Doña Rosa'],['Tipo','Lavaloza concentrado'],['Aroma','Limón'],['Formato','5 L']]},
+  {id:'relux', img:'aseo-relux.jpg', tipo:'limpieza', marca:'Relux', nombre:'Relux jabón líquido cremoso aroma neutral', peso:'5 L', precio:6750,
+   desc:'Jabón líquido cremoso Relux, aroma neutral, en bidón de 5 litros.',
+   ben:['Jabón líquido de textura cremosa','Aroma neutral','Bidón de 5 litros, rinde mucho'],
+   ficha:[['Marca','Relux'],['Tipo','Jabón líquido cremoso'],['Aroma','Neutral'],['Formato','5 L']]},
+  {id:'neatpoolalguicida', img:'pisc-alguicida.jpg', tipo:'piscina', marca:'Neatpool', nombre:'Neatpool alguicida para piscinas', peso:'5 L', precio:6500,
+   desc:'Alguicida Neatpool para el tratamiento del agua de piscinas: controla e impide la aparición de algas y musgo. Bidón de aproximadamente 5 litros.',
+   ben:['Controla e impide la aparición de algas y musgo','Clarifica el agua','Compuesto orgánico de amonio cuaternario','Bidón de aprox. 5 litros'],
+   ficha:[['Marca','Neatpool'],['Tipo','Alguicida'],['Uso','Tratamiento de agua de piscinas'],['Formato','Aprox. 5 L']]},
+  {id:'neatpoolclarificante', img:'pisc-clarificante.jpg', tipo:'piscina', marca:'Neatpool', nombre:'Neatpool clarificante para piscinas', peso:'5 L', precio:6500,
+   desc:'Clarificante Neatpool (policloruro de aluminio): elimina las partículas en suspensión que enturbian el agua de la piscina y mejora el filtrado. Bidón de aproximadamente 5 litros.',
+   ben:['Elimina la turbiedad del agua','Agrupa las partículas en suspensión','Mejora la eficiencia del filtrado','Bidón de aprox. 5 litros'],
+   ficha:[['Marca','Neatpool'],['Tipo','Clarificante (policloruro de aluminio)'],['Uso','Agua de piscinas'],['Formato','Aprox. 5 L']]},
+  {id:'qmggranulado', img:'pisc-cloro-granulado.jpg', tipo:'piscina', marca:'QMG Water', nombre:'QMG Water cloro granulado para piscinas', peso:'1 kg', precio:4300,
+   desc:'Cloro granulado QMG Water para piscinas, concentración al 60%, en pote de 1 kg.',
+   ben:['Desinfecta','Blanquea','Purifica el agua','Concentración al 60%'],
+   ficha:[['Marca','QMG Water'],['Tipo','Cloro granulado'],['Concentración','60%'],['Formato','1 kg']]},
+  {id:'qmgtriple', img:'pisc-cloro-triple.jpg', tipo:'piscina', marca:'QMG Water', nombre:'QMG Water cloro triple acción para piscinas', peso:'1 kg', precio:4300,
+   desc:'Cloro triple acción QMG Water en tabletas para piscinas, en pote de 1 kg.',
+   ben:['Triple acción: bactericida, clarificante y alguicida','En tabletas','Pote de 1 kg'],
+   ficha:[['Marca','QMG Water'],['Tipo','Cloro triple acción en tabletas'],['Formato','1 kg']]},
+  {id:'qmgdecloradoras', img:'pisc-decloradoras.jpg', tipo:'piscina', marca:'QMG Water', nombre:'QMG Water tabletas decloradoras', peso:'1 pote', precio:13900,
+   desc:'Tabletas decloradoras QMG Water (sulfito de sodio), diseñadas para eliminar el cloro residual del agua. Se disuelven en forma lenta.',
+   ben:['Eliminan el cloro residual del agua','Sulfito de sodio de alta concentración','Disolución lenta y rendidora'],
+   ficha:[['Marca','QMG Water'],['Tipo','Tabletas decloradoras (sulfito de sodio)'],['Formato','1 pote']]},
+  {id:'abolengoxl', img:'aseo-abolengo.jpg', tipo:'limpieza', marca:'Abolengo', nombre:'Abolengo XL toalla de papel 100 metros', peso:'1 rollo (100 m)', precio:3200,
+   desc:'Toalla de papel Abolengo XL, 1 rollo de 100 metros con 449 hojas dobles de aprox. 22,5 x 17,6 cm.',
+   ben:['Rollo de 100 metros','449 hojas dobles','Más conveniente por su tamaño XL'],
+   ficha:[['Marca','Abolengo'],['Tipo','Toalla de papel'],['Contenido','1 rollo de 100 m (449 hojas dobles)']]},
+  {id:'elite4', oculto:true, img:'aseo-elite.jpg', tipo:'limpieza', marca:'Elite', nombre:'Elite Ultra Suave papel higiénico 4 rollos', peso:'4 rollos x 50 m', precio:3200,
+   desc:'Papel higiénico Elite Ultra Suave doble hoja, paquete de 4 rollos de 50 metros.',
+   ben:['Papel higiénico ultra suave','Doble hoja','Suave y delicado con la piel','Rollos de 50 metros'], ficha:[['Marca','Elite'],['Tipo','Papel higiénico doble hoja'],['Contenido','4 rollos de 50 m']]},
+  {id:'elitemanga', oculto:true, img:'aseo-elite.jpg', tipo:'limpieza', marca:'Elite', nombre:'Elite Ultra Suave papel higiénico manga', peso:'1 manga', precio:25000,
+   desc:'Manga de papel higiénico Elite Ultra Suave doble hoja, rollos de 50 metros. Conviene para comprar por cantidad.',
+   ben:['Papel higiénico ultra suave','Doble hoja','Suave y delicado con la piel','Rollos de 50 metros'], ficha:[['Marca','Elite'],['Tipo','Papel higiénico doble hoja'],['Contenido','1 manga']]},
+  {id:'elite', img:'aseo-elite.jpg', tipo:'limpieza', marca:'Elite', nombre:'Elite Ultra Suave papel higiénico', peso:'Paquete o manga', precio:3200,
+   opciones:[{id:'elite4',t:'Paquete 4 rollos',p:3200},{id:'elitemanga',t:'Manga',p:25000}],
+   desc:'Papel higiénico Elite Ultra Suave doble hoja, rollos de 50 metros. Puedes llevarlo de dos formas: el paquete de 4 rollos, para el uso de la semana, o la manga, que trae varios paquetes juntos y te conviene si compras por cantidad.',
+   ben:['Doble hoja, suave y delicado con la piel','Rollos de 50 metros','Paquete de 4 rollos: $3.200','Manga con varios paquetes: $25.000, más conveniente por cantidad'],
+   ficha:[['Marca','Elite'],['Tipo','Papel higiénico doble hoja'],['Paquete','4 rollos de 50 m — $3.200'],['Manga','Varios paquetes — $25.000']]},
+  {id:'ovella4', oculto:true, img:'aseo-ovella.jpg', tipo:'limpieza', marca:'Ovella', nombre:'Ovella Hiper papel higiénico 4 rollos', peso:'4 rollos x 50 m', precio:2700,
+   desc:'', ben:[], ficha:[]},
+  {id:'ovellamanga', oculto:true, img:'aseo-ovella.jpg', tipo:'limpieza', marca:'Ovella', nombre:'Ovella Hiper papel higiénico manga', peso:'1 manga', precio:18900,
+   desc:'', ben:[], ficha:[]},
+  {id:'ovella', img:'aseo-ovella.jpg', tipo:'limpieza', marca:'Ovella', nombre:'Ovella Hiper papel higiénico', peso:'Paquete o manga', precio:2700,
+   opciones:[{id:'ovella4',t:'Paquete 4 rollos',p:2700},{id:'ovellamanga',t:'Manga',p:18900}],
+   desc:'Papel higiénico Ovella Hiper doble hoja, de ultra rendimiento, rollos de 50 metros. Puedes llevarlo de dos formas: el paquete de 4 rollos, para el uso de la semana, o la manga, que trae varios paquetes juntos y te conviene si compras por cantidad.',
+   ben:['Doble hoja de ultra rendimiento','Rollos de 50 metros','Paquete de 4 rollos: $2.700','Manga con varios paquetes: $18.900, más conveniente por cantidad'],
+   ficha:[['Marca','Ovella'],['Tipo','Papel higiénico doble hoja'],['Paquete','4 rollos de 50 m — $2.700'],['Manga','Varios paquetes — $18.900']]},
+  {id:'novagigante', img:'aseo-nova.jpg', tipo:'limpieza', marca:'Nova', nombre:'Nova Ultra Gigante toalla de papel 70 metros', peso:'1 rollo (70 m)', precio:3450,
+   desc:'Toalla de papel Nova Ultra Gigante, 1 rollo de 70 metros doble hoja con 350 hojas de 20 x 20 cm.',
+   ben:['Rollo gigante de 70 metros','Doble hoja, 350 hojas','30% más absorbente por hoja (Ultra Absorb)'],
+   ficha:[['Marca','Nova'],['Tipo','Toalla de papel doble hoja'],['Contenido','1 rollo de 70 m (350 hojas)']]},
+  {id:'confort4', img:'aseo-confort.jpg', tipo:'limpieza', marca:'Confort', nombre:'Confort papel higiénico 4 rollos', peso:'4 rollos x 30 m', precio:1600,
+   desc:'Papel higiénico Confort doble hoja con tecnología esponjada, paquete de 4 rollos de 30 metros.',
+   ben:['Doble hoja','Tecnología esponjada','Paquete de 4 rollos de 30 metros'],
+   ficha:[['Marca','Confort'],['Tipo','Papel higiénico doble hoja'],['Contenido','4 rollos de 30 m']]},
+  {id:'proactivesabanilla', img:'aseo-proactive.jpg', tipo:'limpieza', marca:'Proactive', nombre:'Proactive sabanilla protector de cama', peso:'8 unidades (60 x 90 cm)', precio:4900,
+   desc:'Sabanilla protectora de cama Proactive para la higiene y cuidado del adulto mayor. Paquete de 8 unidades, talla única de 60 x 90 cm.',
+   ben:['Superabsorbente, con más gel','Hipoalergénica, con aloe vera y pH neutro','Bordes reforzados y adhesivo de fijación','8 unidades de 60 x 90 cm'],
+   ficha:[['Marca','Proactive'],['Tipo','Sabanilla protector de cama'],['Talla','Única, 60 x 90 cm'],['Contenido','8 unidades']]},
+  {id:'omopiel', img:'aseo-omo-piel.jpg', tipo:'limpieza', marca:'OMO', nombre:'OMO Piel Sensible detergente para preparar', peso:'500 ml (rinde 3 L)', precio:5300,
+   desc:'Detergente OMO Piel Sensible hipoalergénico, para preparar: la botella de 500 ml rinde 3 litros y hasta 60 lavados.',
+   ben:['Hipoalergénico, para piel sensible','Para preparar: rinde 3 litros','Hasta 60 lavados'],
+   ficha:[['Marca','OMO'],['Tipo','Detergente líquido para preparar'],['Contenido','500 ml, rinde 3 L']]},
+  {id:'omoultraconc', img:'aseo-omo-ultraconc.jpg', tipo:'limpieza', marca:'OMO', nombre:'OMO Ultraconcentrado detergente para preparar', peso:'500 ml (rinde 3 L)', precio:5300,
+   desc:'Detergente OMO Ultraconcentrado para preparar: la botella de 500 ml rinde 3 litros y hasta 60 lavados.',
+   ben:['Ultraconcentrado','Para preparar: rinde 3 litros','Hasta 60 lavados'],
+   ficha:[['Marca','OMO'],['Tipo','Detergente líquido ultraconcentrado para preparar'],['Contenido','500 ml, rinde 3 L']]},
+  {id:'omoultrapower', img:'aseo-omo-ultrapower.jpg', tipo:'limpieza', marca:'OMO', nombre:'OMO Ultra Power detergente concentrado', peso:'400 ml', precio:1500,
+   desc:'Detergente líquido concentrado OMO Ultra Power en doypack de 400 ml, rinde hasta 800 ml. Edición limitada.',
+   ben:['Ultra limpieza, ultra rendimiento','Tecnología 5x en remoción de manchas','Rinde hasta 800 ml'],
+   ficha:[['Marca','OMO'],['Tipo','Detergente líquido concentrado'],['Contenido','400 ml']]},
+  {id:'wynvidrios', img:'aseo-wyn.jpg', tipo:'limpieza', marca:'Wyn', nombre:'Wyn limpiador vidrios y multiuso', peso:'450 ml', precio:1900,
+   desc:'Limpiador Wyn para vidrios y multiuso, en doypack de recarga de 450 ml.',
+   ben:['Para vidrios y superficies','Secado rápido','Superficies brillantes, sin aureolas'],
+   ficha:[['Marca','Wyn'],['Tipo','Limpiador vidrios y multiuso'],['Contenido','450 ml']]},
+  {id:'alpiste', nota:'A granel · de preferencia venta en local', img:'otras-alpiste.jpg', tipo:'otras', marca:'', nombre:'Alpiste para aves a granel', peso:'precio por kg', precio:2800,
+   desc:'Alpiste para aves como canarios, catas y otros pájaros. Se vende a granel, por kilo, y de preferencia en el local.',
+   ben:['Semilla para aves','Ideal para canarios, catas y otros pájaros','Se vende a granel, por kilo','De preferencia venta en el local'],
+   ficha:[['Para','Aves'],['Tipo','Alpiste (semilla)'],['Venta','A granel, $2.800 el kg, de preferencia en el local']]},
+  {id:'noble4', img:'aseo-noble.jpg', tipo:'limpieza', marca:'Noble', nombre:'Noble papel higiénico 4 rollos', peso:'4 rollos x 23 m', precio:1300,
+   desc:'Papel higiénico Noble doble hoja, paquete de 4 rollos de 23 metros.',
+   ben:['Doble hoja','Paquete de 4 rollos de 23 metros','Envase reciclable'],
+   ficha:[['Marca','Noble'],['Tipo','Papel higiénico doble hoja'],['Contenido','4 rollos de 23 m']]},
+  {id:'flashpisos', img:'aseo-flash-pisos.jpg', tipo:'limpieza', marca:'Flash', nombre:'Flash limpiapisos lavanda', peso:'2 L', precio:1800,
+   desc:'Limpiapisos Flash con fragancia intensa a lavanda, para todo tipo de superficies, en botella de 2 litros.',
+   ben:['Nueva fórmula: mayor limpieza y duración','Fragancia intensa a lavanda','Para todo tipo de superficies','Producto biodegradable'],
+   ficha:[['Marca','Flash'],['Tipo','Limpiapisos'],['Aroma','Lavanda'],['Contenido','2 L']]},
+  {id:'clorinda', img:'aseo-clorinda.jpg', tipo:'limpieza', marca:'Clorinda', nombre:'Clorinda cloro tradicional', peso:'2 kg', precio:3100,
+   desc:'Cloro tradicional Clorinda triple poder (hipoclorito de sodio 4%), en botella de 2 kilos.',
+   ben:['Triple poder: limpia, desinfecta y blanquea','Elimina el 99,9% de virus y bacterias','Hipoclorito de sodio 4%'],
+   ficha:[['Marca','Clorinda'],['Tipo','Cloro tradicional (desinfectante)'],['Contenido','2 kg']]},
+  {id:'excellcitrico', img:'aseo-excell-citrico.jpg', tipo:'limpieza', marca:'Excell', nombre:'Excell limpiapisos aroma cítrico frutal', peso:'900 ml', precio:1990,
+   desc:'Limpiapisos Excell biodegradable con amonio cuaternario, aroma cítrico frutal, en botella de 900 ml.',
+   ben:['Limpiapisos biodegradable','Con amonio cuaternario','Elimina el 99,9% de bacterias y hongos','Botella de 900 ml'], ficha:[['Marca','Excell'],['Tipo','Limpiapisos biodegradable'],['Aroma','Cítrico frutal'],['Contenido','900 ml']]},
+  {id:'excellprimavera', img:'aseo-excell-primavera.jpg', tipo:'limpieza', marca:'Excell', nombre:'Excell limpiapisos aroma primavera', peso:'900 ml', precio:1990,
+   desc:'Limpiapisos Excell biodegradable con amonio cuaternario, aroma primavera, en botella de 900 ml.',
+   ben:['Limpiapisos biodegradable','Con amonio cuaternario','Elimina el 99,9% de bacterias y hongos','Botella de 900 ml'], ficha:[['Marca','Excell'],['Tipo','Limpiapisos biodegradable'],['Aroma','Primavera'],['Contenido','900 ml']]},
+  {id:'killertodo', img:'aseo-killer-todo.jpg', tipo:'limpieza', marca:'Killer', nombre:'Killer insecticida mata todo insecto', peso:'560 cc (320 g)', precio:3900,
+   desc:'Insecticida en aerosol Killer 1000 mata todo insecto, 560 cc (320 g).',
+   ben:['Mata todo tipo de insecto','Efectividad comprobada (registro ISP)','Aerosol de 560 cc'],
+   ficha:[['Marca','Killer 1000'],['Tipo','Insecticida en aerosol'],['Contenido','560 cc (320 g)']]},
+  {id:'killeraranas', img:'aseo-killer-aranas.jpg', tipo:'limpieza', marca:'Killer', nombre:'Killer insecticida mata arañas y cucarachas', peso:'560 cc (345 g)', precio:3900,
+   desc:'Insecticida en aerosol Killer 1000 mata arañas y cucarachas, 560 cc (345 g).',
+   ben:['Mata arañas y cucarachas en el acto','Efecto residual','Efectividad comprobada (registro ISP)'],
+   ficha:[['Marca','Killer 1000'],['Tipo','Insecticida en aerosol'],['Contenido','560 cc (345 g)']]},
+  {id:'killermoscas', img:'aseo-killer-moscas.jpg', tipo:'limpieza', marca:'Killer', nombre:'Killer insecticida mata moscas, mosquitos y zancudos', peso:'560 cc (320 g)', precio:3900,
+   desc:'Insecticida en aerosol Killer 1000 mata moscas, mosquitos y zancudos, 560 cc (320 g).',
+   ben:['Mata moscas, mosquitos y zancudos','Doble acción: mata y sigue matando','Efectividad comprobada (registro ISP)'],
+   ficha:[['Marca','Killer 1000'],['Tipo','Insecticida en aerosol'],['Contenido','560 cc (320 g)']]},
+  {id:'excelllavanda', img:'aseo-excell-lavanda.jpg', tipo:'limpieza', marca:'Excell', nombre:'Excell limpiapisos aroma lavanda', peso:'900 ml', precio:1990,
+   desc:'Limpiapisos Excell biodegradable con amonio cuaternario, aroma lavanda, en botella de 900 ml.',
+   ben:['Limpiapisos biodegradable','Con amonio cuaternario','Elimina el 99,9% de bacterias y hongos','Botella de 900 ml'], ficha:[['Marca','Excell'],['Tipo','Limpiapisos biodegradable'],['Aroma','Lavanda'],['Contenido','900 ml']]},
+  {id:'lysoform', img:'aseo-lysoform.jpg', tipo:'limpieza', marca:'Lysoform', nombre:'Lysoform desinfectante ambientes y superficies original', peso:'495 cc (360 g)', precio:4900,
+   desc:'Desinfectante en aerosol Lysoform para ambientes y superficies, fragancia original, pack ahorro de 495 cc (360 g).',
+   ben:['Mata el 99,9% de hongos, virus y bacterias','Efectivo en más de 100 superficies','Fragancia original','Pack ahorro de 495 cc'],
+   ficha:[['Marca','Lysoform'],['Tipo','Desinfectante en aerosol'],['Fragancia','Original'],['Contenido','495 cc (360 g)']]},
+  {id:'cepillobano', img:'aseo-cepillo.jpg', tipo:'limpieza', marca:'', nombre:'Cepillo de baño', peso:'1 unidad', precio:800,
+   desc:'Cepillo para limpiar el baño, con mango ergonómico antideslizante y cerdas firmes.',
+   ben:['Mango ergonómico antideslizante','Cerdas firmes para una limpieza profunda'],
+   ficha:[['Tipo','Cepillo de baño'],['Contenido','1 unidad']]},
+  {id:'vanishrosa', img:'aseo-vanish-rosa.jpg', tipo:'limpieza', marca:'Vanish', nombre:'Vanish quitamanchas líquido ropa de color', peso:'300 ml (repuesto)', precio:1700,
+   desc:'Quitamanchas líquido Vanish para ropa de color, en repuesto doypack. Remueve manchas y cuida los colores.',
+   ben:['Remueve manchas y cuida los colores','Elimina el 99,9% de virus y bacterias','No daña las prendas'],
+   ficha:[['Marca','Vanish'],['Tipo','Quitamanchas líquido'],['Para','Ropa de color'],['Formato','Repuesto 300 ml']]},
+  {id:'vanishblanco', img:'aseo-vanish-blanco.jpg', tipo:'limpieza', marca:'Vanish', nombre:'Vanish Blanco Total quitamanchas líquido', peso:'300 ml (repuesto)', precio:1700,
+   desc:'Quitamanchas líquido Vanish Blanco Total para ropa blanca, en repuesto doypack. Remueve manchas y deja los blancos más blancos.',
+   ben:['Remueve manchas, blancos más blancos','Elimina el 99,9% de virus y bacterias','No daña las prendas'],
+   ficha:[['Marca','Vanish'],['Tipo','Quitamanchas líquido'],['Para','Ropa blanca'],['Formato','Repuesto 300 ml']]},
+  {id:'sapolio', img:'aseo-sapolio.jpg', tipo:'limpieza', marca:'Sapolio', nombre:'Sapolio perfumador de telas pétalos de rosa', peso:'300 ml', precio:2600,
+   desc:'Perfumador de telas Sapolio, aroma pétalos de rosa, en botella con gatillo de 300 ml.',
+   ben:['Perfuma ropa, cortinas y tapices','Aroma pétalos de rosa','Botella con gatillo de 300 ml'],
+   ficha:[['Marca','Sapolio'],['Tipo','Perfumador de telas'],['Aroma','Pétalos de rosa'],['Contenido','300 ml']]},
+  {id:'arcadiacolor', img:'aseo-arcadia-color.jpg', tipo:'limpieza', marca:'Arcadia', nombre:'Arcadia quitamanchas ropa color', peso:'960 g', precio:1500,
+   desc:'Quitamanchas líquido Arcadia para ropa de color, en botella de 960 gramos.',
+   ben:['Remueve manchas en ropa de color','Cuida los colores de tus prendas','Botella de 960 g'],
+   ficha:[['Marca','Arcadia'],['Tipo','Quitamanchas ropa color'],['Contenido','960 g']]},
+  {id:'aromchirimoya', img:'aseo-arom-chirimoya.jpg', tipo:'limpieza', marca:'Arom', nombre:'Arom aromatizante chirimoya alegre', peso:'225 g', precio:1900,
+   desc:'Aromatizante ambiental en aerosol Arom, fragancia chirimoya alegre, 225 gramos.',
+   ben:['Perfuma y refresca tus ambientes','Fragancia frutal chirimoya alegre','Aerosol de 225 g'],
+   ficha:[['Marca','Arom'],['Tipo','Aromatizante ambiental en aerosol'],['Aroma','Chirimoya alegre'],['Contenido','225 g']]},
+  {id:'cifcrema', img:'aseo-cif-crema.jpg', tipo:'limpieza', marca:'Cif', nombre:'Cif crema multiuso original', peso:'500 ml', precio:2900,
+   desc:'Limpiador en crema Cif multiuso original, remueve la suciedad difícil en más de 100 superficies, 500 ml.',
+   ben:['Remueve el 100% de la suciedad difícil al instante','Para más de 100 superficies','Ideal para cocina y baño','Botella de 500 ml'],
+   ficha:[['Marca','Cif'],['Tipo','Limpiador en crema multiuso'],['Variedad','Original'],['Contenido','500 ml']]},
+  {id:'clorinda500', img:'aseo-clorinda-500.jpg', tipo:'limpieza', marca:'Clorinda', nombre:'Clorinda cloro tradicional', peso:'500 g', precio:1500,
+   desc:'Cloro tradicional Clorinda triple poder (hipoclorito de sodio 4%), en botella de 500 gramos.',
+   ben:['Triple poder: limpia, desinfecta y blanquea','Elimina el 99,9% de virus y bacterias','Hipoclorito de sodio 4%'],
+   ficha:[['Marca','Clorinda'],['Tipo','Cloro tradicional (desinfectante)'],['Contenido','500 g']]},
+  {id:'cloroxblancos', img:'aseo-clorox-blancos.jpg', tipo:'limpieza', marca:'Clorox', nombre:'Clorox Ropa quitamanchas blancos intensos', peso:'370 g', precio:1200,
+   desc:'Quitamanchas Clorox Ropa para blancos intensos, con el poder del cloro y agente antiamarilleo, 370 gramos.',
+   ben:['Ropa blanca radiante','Agente antiamarilleo','Con el poder del cloro','No daña tus prendas blancas'],
+   ficha:[['Marca','Clorox'],['Tipo','Quitamanchas ropa blanca'],['Contenido','370 g']]},
+  {id:'cloroxcolor', img:'aseo-clorox-color.jpg', tipo:'limpieza', marca:'Clorox', nombre:'Clorox Ropa sin cloro ultra quitamanchas 4 en 1', peso:'370 g', precio:1400,
+   desc:'Ultra quitamanchas Clorox Ropa sin cloro 4 en 1, para ropa de color, 370 gramos.',
+   ben:['Sin cloro: cuida los colores','Fórmula 4 en 1','Cuidado efectivo y fácil'],
+   ficha:[['Marca','Clorox'],['Tipo','Quitamanchas ropa color (sin cloro)'],['Contenido','370 g']]},
+  {id:'downybrisa', img:'aseo-downy-brisa.jpg', tipo:'limpieza', marca:'Downy', nombre:'Downy suavizante concentrado brisa intensa', peso:'450 ml', precio:3500,
+   desc:'Suavizante concentrado Downy brisa intensa, perfume de larga duración, 450 ml (formato promocional).',
+   ben:['Perfume de larga duración','Suavizante concentrado','Formato promocional de 450 ml'],
+   ficha:[['Marca','Downy'],['Tipo','Suavizante concentrado'],['Aroma','Brisa intensa'],['Contenido','450 ml']]},
+  {id:'downytropical', img:'aseo-downy-tropical.jpg', tipo:'limpieza', marca:'Downy', nombre:'Downy suavizante concentrado verano tropical', peso:'450 ml', precio:3500,
+   desc:'Suavizante concentrado Downy verano tropical, perfume de larga duración, 450 ml (formato promocional).',
+   ben:['Perfume de larga duración','Suavizante concentrado','Formato promocional de 450 ml'],
+   ficha:[['Marca','Downy'],['Tipo','Suavizante concentrado'],['Aroma','Verano tropical'],['Contenido','450 ml']]},
+  {id:'bpbigbang', img:'aseo-bp-bigbang.jpg', tipo:'limpieza', marca:'Baden Powell', nombre:'Baden Powell Big Bang sarro y hongos', peso:'500 cc', precio:2600,
+   desc:'Limpiador Big Bang de Baden Powell en pulverizador, elimina sarro, hongos, orina, óxido y grasa en baños y cocina, 500 cc.',
+   ben:['Elimina sarro, hongos, orina y óxido','Para lavamanos, tinas, WC, azulejos y grifería','También para mesones y lavaplatos','Producto ácido: usar guantes y gafas'],
+   ficha:[['Marca','Baden Powell'],['Tipo','Limpiador antisarro y antihongos'],['Formato','Pulverizador'],['Contenido','500 cc'],['Precaución','Producto ácido, irritante para los ojos']]},
+  {id:'bpfrutosrojos', img:'aseo-bp-frutosrojos.jpg', tipo:'limpieza', marca:'Baden Powell', nombre:'Baden Powell desodorante líquido frutos rojos', peso:'500 ml', precio:3900,
+   desc:'Desodorante ambiental líquido Baden Powell con fragancia a frutos rojos, en pulverizador de 500 ml.',
+   ben:['Fragancia frutal fresca a frutos rojos','Para hogar, baños, gimnasios y autos','No mancha las superficies','Biodegradable'],
+   ficha:[['Marca','Baden Powell'],['Tipo','Desodorante ambiental líquido'],['Aroma','Frutos rojos'],['Formato','Pulverizador'],['Contenido','500 ml'],['Precaución','Inflamable']]},
+  {id:'bpmanzana', img:'aseo-bp-manzana.jpg', tipo:'limpieza', marca:'Baden Powell', nombre:'Baden Powell desodorante líquido manzana canela', peso:'500 ml', precio:3900,
+   desc:'Desodorante ambiental líquido Baden Powell con aroma a manzana canela, en pulverizador de 500 ml.',
+   ben:['Aroma cálido a manzana y canela','Elimina olores de cocina, humedad y transpiración','No mancha las superficies','Biodegradable'],
+   ficha:[['Marca','Baden Powell'],['Tipo','Desodorante ambiental líquido'],['Aroma','Manzana canela'],['Formato','Pulverizador'],['Contenido','500 ml'],['Precaución','Inflamable']]},
+  {id:'bpneutra500', img:'aseo-bp-neutralizador-500.jpg', tipo:'limpieza', marca:'Baden Powell', nombre:'Baden Powell neutralizador de olores todo tipo', peso:'500 ml', precio:5200,
+   desc:'Neutralizador de olores Baden Powell a base de sales de zinc: elimina el mal olor en vez de enmascararlo. Pulverizador de 500 ml.',
+   ben:['Elimina el mal olor, no lo tapa','Para camas y areneros de mascotas, basureros, baños y zapatos','Biodegradable'],
+   ficha:[['Marca','Baden Powell'],['Tipo','Neutralizador de olores'],['Formato','Pulverizador'],['Contenido','500 ml'],['Precaución','Inflamable']]},
+  {id:'bpneutra1l', img:'aseo-bp-neutralizador-1l.jpg', tipo:'limpieza', marca:'Baden Powell', nombre:'Baden Powell neutralizador de olores todo tipo', peso:'1 L (repuesto)', precio:7500,
+   desc:'Neutralizador de olores Baden Powell a base de sales de zinc, en botella de 1 litro para rellenar tu pulverizador.',
+   ben:['Elimina el mal olor, no lo tapa','Para camas y areneros de mascotas, basureros, baños y zapatos','Rinde el doble que el pulverizador','Biodegradable'],
+   ficha:[['Marca','Baden Powell'],['Tipo','Neutralizador de olores'],['Formato','Botella (repuesto)'],['Contenido','1.000 ml'],['Precaución','Inflamable']]},
+  {id:'bpvirutilla', img:'aseo-bp-virutilla.jpg', tipo:'limpieza', marca:'Baden Powell', nombre:'Baden Powell virutilla líquida', peso:'1.000 ml', precio:3900,
+   desc:'Virutilla líquida Baden Powell para limpiar y preparar pisos de madera, remueve ceras gastadas y endurecidas. Botella de 1 litro.',
+   ben:['Remueve ceras gastadas y endurecidas','Prepara el piso de madera para encerar','Aplicar con un trapo limpio','No usar en pisos de goma o asfálticos'],
+   ficha:[['Marca','Baden Powell'],['Tipo','Virutilla líquida para pisos de madera'],['Contenido','1.000 ml'],['Precaución','Inflamable, evitar chispas']]},
+  {id:'mazuritortuga', img:'otras-mazuri-tortuga.jpg', tipo:'otras', marca:'Mazuri', nombre:'Mazuri alimento para tortugas acuáticas (Aquatic Turtle Diet)', peso:'340 g', precio:12500,
+   desc:'Alimento Mazuri Aquatic Turtle Diet para tortugas acuáticas, en pellets flotantes para todas sus etapas de vida.',
+   ben:['Pellets flotantes para una alimentación natural','Alto contenido de proteína de pescado','Sin colorantes artificiales','Para todas las etapas de vida'],
+   ficha:[['Marca','Mazuri'],['Para','Tortugas acuáticas'],['Etapa','Todas las etapas de vida'],['Formato','340 g']]},
+  {id:'nomadegato', img:'nomade-gato.jpg', tipo:'gato', marca:'Nómade', nombre:'Nómade Gato Adulto mix proteico', peso:'10 kg', precio:29500,
+   desc:'Alimento premium chileno, completo y balanceado, para gatos adultos. Su fórmula mix proteico combina proteínas de distintos orígenes.',
+   ben:['Mix proteico con proteínas de origen mixto','Alimento completo y balanceado para gatos adultos','Línea premium de Nómade, producto chileno'],
+   ficha:[['Marca','Nómade Premium'],['Para','Gatos adultos'],['Fórmula','Mix proteico'],['Formato','Saco 10 kg'],['Origen','Chile']]},
+];
+// Huevos: precio por bandeja (b) y por unidad (u)
+const EG=[{id:'super',c:'Super',b:4600,u:250,n:20},{id:'extra',c:'Extra',b:5700,u:230,n:30},{id:'primera',c:'Primera',b:4900,u:180,n:30},{id:'segunda',c:'Segunda',b:4100,u:160,n:30}];
+EG.forEach(e=>{P.push({id:'huevo-'+e.id+'-b',tipo:'huevo',nombre:'Huevos '+e.c+' (bandeja de '+e.n+')',peso:'',precio:e.b},{id:'huevo-'+e.id+'-u',tipo:'huevo',nombre:'Huevos '+e.c+' (unidad)',peso:'',precio:e.u})});
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LBL={perro:'Perros',gato:'Gatos',otras:'Otras mascotas',snack:'Snacks',aseo:'Arena para gatos',limpieza:'Productos de aseo',piscina:'Productos de piscina',promo:'Promociones'},ORD={perro:0,gato:1,otras:2,snack:3,aseo:4,limpieza:5,piscina:6};
+const LT=(p,q)=>p.promo?Math.floor(q/p.promo.n)*p.promo.p+(q%p.promo.n)*p.precio:q*p.precio;
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const clp=n=>'$'+n.toLocaleString('es-CL');
+let filtro='todos', cart={}, cur=null, tab='desc';
+function irA(el){const sm=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';requestAnimationFrame(()=>{const y=el.getBoundingClientRect().top+(window.scrollY||document.documentElement.scrollTop);try{window.scrollTo({top:y,behavior:sm})}catch(_){window.scrollTo(0,y)}setTimeout(()=>{if(Math.abs(el.getBoundingClientRect().top)>60){try{el.scrollIntoView({block:'start'})}catch(_){el.scrollIntoView(true)}}},700)})}
+try{cart=JSON.parse(localStorage.getItem('bajon-cart')||'{}')||{}}catch(e){cart={}}
+const save=()=>{try{localStorage.setItem('bajon-cart',JSON.stringify(cart))}catch(e){}};
+
+
+
+function grid(){
+  const q=norm($('#q').value.trim());
+  const list=P.filter(p=>p.tipo!=='huevo'&&!p.oculto&&(filtro==='todos'||p.tipo===filtro||(filtro==='promo'&&(p.promo||p.oferta)))&&(!q||norm([p.nombre,p.marca,p.desc,LBL[p.tipo]].join(' ')).includes(q))).sort((x,y)=>x.tipo===y.tipo?x.nombre.localeCompare(y.nombre,'es',{sensitivity:'base',numeric:true}):(ORD[x.tipo]-ORD[y.tipo]));
+  const eggM=!q||norm('huevos huevo bandeja '+EG.map(e=>e.c).join(' ')).includes(q);
+  const eggOk=(filtro==='huevo'&&eggM)||(filtro==='todos'&&!!q&&eggM);
+  const inicio=filtro==='todos'&&!q;
+  $('#local').hidden=!inicio;
+  $('#catalogo').hidden=inicio||filtro==='huevo'||(!!q&&!list.length&&eggOk);$('#huevos').hidden=!eggOk;
+  $('#catTitle').textContent=q?'Resultados de búsqueda':(LBL[filtro]||'Nuestros productos');
+  $('#qClr').hidden=!q;
+  $('#qInfo').textContent=q?(list.length||eggOk?`Resultados para “${$('#q').value.trim()}”`:`No encontramos “${$('#q').value.trim()}”. Prueba con otra palabra o escríbenos por WhatsApp.`):(!list.length&&LBL[filtro]?`Pronto agregaremos productos en “${LBL[filtro]}”. Pregúntanos por WhatsApp qué tenemos disponible.`:'');
+  $('#grid').innerHTML=list.map(p=>`
+  <article class="card">
+    <button class="ph" data-open="${p.id}" aria-label="Ver ficha de ${esc(p.nombre)}"><img src="${p.img}" alt="${esc(p.nombre)}" loading="lazy"></button>
+    <div class="bd"><span class="tag">${LBL[p.tipo]}${p.peso?' · '+esc(p.peso):''}</span><h3>${esc(p.nombre)}</h3>
+    ${p.promo?`<span class="granel promo">Oferta: ${p.promo.n} x ${clp(p.promo.p)}</span>`:''}${p.oferta?`<span class="granel promo">¡Precio de promoción!</span>`:''}
+    ${p.nota?`<span class="granel">${esc(p.nota)}</span>`:''}
+    ${p.kg?`<span class="granel">A granel: ${clp(p.kg)} el kg · solo venta en local</span>`:''}
+    ${p.opciones?`<div class="opts">${p.opciones.map(o=>`<div class="opt"><span><b>${esc(o.t)}</b><br><span class="price">${clp(o.p)}</span></span><button class="btn" data-add="${o.id}" aria-label="Agregar ${esc(o.t)}">Agregar</button></div>`).join('')}<button class="btn ghost" data-open="${p.id}">Ver ficha</button></div>`:`<div class="row"><span><span class="price">${clp(p.precio)}</span>${p.antes?`<s class="antes">${clp(p.antes)}</s><span class="ahorro">Ahorras ${clp(p.antes-p.precio)}</span>`:''}</span><span style="display:flex;gap:8px"><button class="btn ghost" data-open="${p.id}">Ver ficha</button><button class="btn" data-add="${p.id}" aria-label="Agregar ${esc(p.nombre)}">Agregar</button></span></div>`}</div>
+  </article>`).join('');
+}
+function pane(){
+  const p=cur;
+  $('#dPane').innerHTML= tab==='desc'?`<p style="margin:0">${esc(p.desc)}</p>`
+   : tab==='ben'?`<ul>${p.ben.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`
+   : `<table>${p.ficha.concat([['Precio',clp(p.precio)]],p.antes?[['Precio normal',clp(p.antes)]]:[],p.promo?[['Oferta',p.promo.n+' x '+clp(p.promo.p)]]:[],p.kg?[['A granel',clp(p.kg)+' el kg (solo venta en local)']]:[]).map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table>`;
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.t===tab));
+}
+function open(id){
+  cur=P.find(p=>p.id===id);tab='desc';
+  $('#dImg').src=cur.img;$('#dImg').alt=cur.nombre;$('#dTag').textContent=LBL[cur.tipo]+(cur.peso?' · '+cur.peso:'');
+  $('#dTitle').textContent=cur.nombre;$('#dAdd').hidden=!!cur.opciones;$('#dPrice').innerHTML=cur.opciones?`<span class="opts">${cur.opciones.map(o=>`<span class="opt"><span><b>${esc(o.t)}</b><br><span class="price">${esc(clp(o.p))}</span></span><button class="btn" data-add="${o.id}">Agregar</button></span>`).join('')}</span>`:esc(clp(cur.precio))+(cur.antes?` <s class="antes">${esc(clp(cur.antes))}</s><span class="ahorro">Ahorras ${esc(clp(cur.antes-cur.precio))}</span>`:'');$('#dGranel').hidden=!cur.kg;$('#dGranel').textContent=cur.kg?`A granel: ${clp(cur.kg)} el kg · solo venta en local`:'';pane();
+  $('#dlg').classList.add('open');$('#dClose').focus();
+}
+const close=()=>$('#dlg').classList.remove('open');
+function add(id,d){cart[id]=Math.max(0,(cart[id]||0)+d);if(!cart[id])delete cart[id];save();renderCart()}
+function renderCart(){
+  const items=P.filter(p=>cart[p.id]);
+  let tot=0,n=0;
+  $('#lines').innerHTML=items.length?items.map(p=>{const q=cart[p.id];tot+=LT(p,q);n+=q;return `
+    <div class="line"><span class="n">${esc(p.nombre)}<br><span class="small">${clp(p.precio)} c/u${p.promo?' · oferta '+p.promo.n+' x '+clp(p.promo.p):''}</span></span>
+    <span class="qty"><button data-dec="${p.id}" aria-label="Quitar uno">−</button><b>${q}</b><button data-inc="${p.id}" aria-label="Agregar uno">+</button></span>
+    <span class="price">${clp(LT(p,q))}</span></div>`}).join('')
+    :'<p class="small">Aún no agregas productos. Toca “Agregar” en cualquier producto.</p>';
+  $('#tot').textContent=clp(tot);$('#cartCount').textContent=n;if(window.fabUpd)fabUpd(n,clp(tot));
+  const m=items.length?'Hola, El Bajón de las Mascotas. Quiero hacer este pedido:\n'+items.map(p=>`• ${cart[p.id]} x ${p.nombre}${p.peso?' ('+p.peso+')':''} — ${clp(LT(p,cart[p.id]))}${p.promo&&cart[p.id]>=p.promo.n?' (con oferta '+p.promo.n+' x '+clp(p.promo.p)+')':''}`).join('\n')+`\nTotal: ${clp(tot)}\nDirección de entrega: `:'';
+  $('#msg').value=m;
+  $('#wa').innerHTML=WHATSAPP&&m?`<a class="btn" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}" target="_blank" rel="noopener">Enviar por WhatsApp</a>`:'';
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.open)open(t.dataset.open);
+  if(t.dataset.add){add(t.dataset.add,1);t.textContent='¡Agregado!';setTimeout(()=>t.textContent='Agregar',1200)}
+  if(t.dataset.inc)add(t.dataset.inc,1);
+  if(t.dataset.dec)add(t.dataset.dec,-1);
+  if(t.dataset.f){filtro=filtro===t.dataset.f?'todos':t.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===filtro));grid();if(t.classList.contains('sticker')||(filtro!=='todos'&&(innerWidth<=800||matchMedia('(pointer:coarse)').matches)))irA(filtro==='huevo'?$('#huevos'):$('#catalogo'))}
+  if(t.dataset.t){tab=t.dataset.t;pane()}
+});
+$('#dClose').onclick=close;
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('#dAdd').onclick=()=>{add(cur.id,1);close();$('#pedido').scrollIntoView({behavior:'smooth'})};
+$('#q').addEventListener('input',grid);
+{let inView=false,cnt=0;const fab=$('#fab'),upd=()=>{const s=cnt>0&&!inView;fab.classList.toggle('show',s);document.body.classList.toggle('hasfab',cnt>0);fab.tabIndex=s?0:-1};
+ try{new IntersectionObserver(es=>{inView=es[0].isIntersecting;upd()},{threshold:.15}).observe($('#pedido'))}catch(e){}
+ window.fabUpd=(n,t)=>{cnt=n;$('#fabN').textContent=n;$('#fabT').textContent='· '+t;upd()};
+ fab.onclick=()=>$('#pedido').scrollIntoView({behavior:'smooth'});}
+
+{const g=$('#gal'),st=d=>{const f=g.querySelector('figure');g.scrollBy({left:d*((f?f.offsetWidth:300)+14),behavior:'smooth'})};
+$('#gPrev').onclick=()=>st(-1);$('#gNext').onclick=()=>st(1);
+g.addEventListener('keydown',e=>{if(e.key==='ArrowRight')st(1);if(e.key==='ArrowLeft')st(-1)});}
+
+$('#sForm').addEventListener('submit',e=>{e.preventDefault();$('#q').blur();$('#catalogo').hidden?$('#huevos').scrollIntoView({behavior:'smooth'}):$('#catalogo').scrollIntoView({behavior:'smooth'})});
+$('#qClr').onclick=()=>{$('#q').value='';grid();$('#q').focus()};
+const inicio=e=>{if(e)e.preventDefault();filtro='todos';$('#q').value='';document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));close();grid();window.scrollTo({top:0,behavior:'smooth'})};
+$('#goHome').onclick=inicio;document.querySelectorAll('.toTop').forEach(b=>b.onclick=()=>window.scrollTo({top:0,behavior:'smooth'}));$('#logoHome').onclick=inicio;
+$('#goCart').onclick=()=>$('#pedido').scrollIntoView({behavior:'smooth'});
+$('#copy').onclick=async()=>{
+  const m=$('#msg').value;if(!m){$('#copied').textContent='Primero agrega productos.';return}
+  try{await navigator.clipboard.writeText(m);$('#copied').textContent='Pedido copiado. Pégalo en un mensaje para enviarlo.'}
+  catch(err){$('#msg').select();$('#copied').textContent='Selecciona el texto y cópialo manualmente.'}
+};
+let eg='';[[70,96],[118,90],[166,96],[214,90],[262,96],[94,112],[142,110],[190,112],[238,110]].forEach(([x,y],i)=>{eg+=`<ellipse cx="${x}" cy="${y}" rx="22" ry="29" fill="${i%3?'#f3e3c7':'#e9c99a'}"/><ellipse cx="${x-7}" cy="${y-10}" rx="6" ry="9" fill="#fff" opacity=".55"/>`});
+$('#eggSvg').innerHTML=eg;
+$('#eggRows').innerHTML=EG.map(e=>`<tr><td><span class="q">${esc(e.c)}</span><br><span class="small">Bandeja de ${e.n}</span></td>
+  <td><div class="cell"><span class="price">${clp(e.b)}</span><button class="btn" data-add="huevo-${e.id}-b" aria-label="Agregar bandeja ${esc(e.c)}">Agregar</button></div></td>
+  <td><div class="cell"><span class="price">${clp(e.u)}</span><button class="btn ghost" data-add="huevo-${e.id}-u" aria-label="Agregar unidad ${esc(e.c)}">Agregar</button></div></td></tr>`).join('');
+grid();renderCart();
+}
+</script>
+</body>
+</html>
