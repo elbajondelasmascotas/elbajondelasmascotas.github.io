@@ -298,6 +298,9 @@ button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:
 .qty button{width:40px;height:40px;border-radius:10px;border:2px solid #4b7a94;background:transparent;color:var(--cream);font-weight:800}
 .total{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font-size:18px}
 .total .price{font-size:34px;color:var(--sun)}
+.cart .dir{display:block;font-weight:800;margin-bottom:6px}
+.cart input#dir{width:100%;min-height:48px;border-radius:12px;border:2px solid #4b7a94;background:#0f2a3a;color:var(--cream);font:16px/1.4 Nunito,sans-serif;padding:10px 12px;margin-bottom:14px}
+.cart input#dir::placeholder{color:#8aa3b0}
 .cart textarea{width:100%;min-height:170px;border-radius:12px;border:2px solid #4b7a94;background:#0f2a3a;color:var(--cream);font:15px/1.5 Nunito,sans-serif;padding:12px}
 .cart .btn{background:var(--sun);color:var(--dark)}
 .cart a.btn{display:inline-flex;align-items:center;text-decoration:none;background:#25d366;color:#0b2b17}
@@ -312,6 +315,8 @@ button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:
     <div class="total"><span>Total</span><span class="price" id="tot">$0</span></div>
   </div>
   <div>
+    <label class="dir" for="dir">Dirección de entrega</label>
+    <input type="text" id="dir" placeholder="Ej: Calle, número, villa o referencia (o “retiro en local”)" autocomplete="street-address">
     <h3 style="font-size:22px;margin-bottom:8px">Mensaje para enviar</h3>
     <textarea id="msg" readonly aria-label="Mensaje del pedido"></textarea>
     <div class="acts"><button class="btn" id="copy">Copiar pedido</button><span id="wa"></span></div>
@@ -907,7 +912,7 @@ function renderCart(){
     <span class="price">${clp(LT(p,q))}</span></div>`}).join('')
     :'<p class="small">Aún no agregas productos. Toca “Agregar” en cualquier producto.</p>';
   $('#tot').textContent=clp(tot);$('#cartCount').textContent=n;if(window.fabUpd)fabUpd(n,clp(tot));
-  const m=items.length?'Hola, El Bajón de las Mascotas. Quiero hacer este pedido:\n'+items.map(p=>`• ${cart[p.id]} x ${p.nombre}${p.peso?' ('+p.peso+')':''} — ${clp(LT(p,cart[p.id]))}${p.promo&&cart[p.id]>=p.promo.n?' (con oferta '+p.promo.n+' x '+clp(p.promo.p)+')':''}`).join('\n')+`\nTotal: ${clp(tot)}\nDirección de entrega: `:'';
+  const m=items.length?'Hola, El Bajón de las Mascotas. Quiero hacer este pedido:\n'+items.map(p=>`• ${cart[p.id]} x ${p.nombre}${p.peso?' ('+p.peso+')':''} — ${clp(LT(p,cart[p.id]))}${p.promo&&cart[p.id]>=p.promo.n?' (con oferta '+p.promo.n+' x '+clp(p.promo.p)+')':''}`).join('\n')+`\nTotal: ${clp(tot)}\nDirección de entrega: ${$('#dir').value.trim()}`:'';
   $('#msg').value=m;
   $('#wa').innerHTML=WHATSAPP&&m?`<a class="btn" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}" target="_blank" rel="noopener">Enviar por WhatsApp</a>`:'';
 }
@@ -925,6 +930,9 @@ $('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')close()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 $('#dAdd').onclick=()=>{add(cur.id,1);close();$('#pedido').scrollIntoView({behavior:'smooth'})};
 $('#q').addEventListener('input',grid);
+try{$('#dir').value=localStorage.getItem('bajon-dir')||''}catch(e){}
+$('#dir').addEventListener('input',()=>{try{localStorage.setItem('bajon-dir',$('#dir').value)}catch(e){}renderCart()});
+renderCart();
 {let inView=false,cnt=0;const fab=$('#fab'),upd=()=>{const s=cnt>0&&!inView;fab.classList.toggle('show',s);document.body.classList.toggle('hasfab',cnt>0);fab.tabIndex=s?0:-1};
  try{new IntersectionObserver(es=>{inView=es[0].isIntersecting;upd()},{threshold:.15}).observe($('#pedido'))}catch(e){}
  window.fabUpd=(n,t)=>{cnt=n;$('#fabN').textContent=n;$('#fabT').textContent='· '+t;upd()};
