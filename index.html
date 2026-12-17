@@ -316,7 +316,8 @@ button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:
   </div>
   <div>
     <label class="dir" for="dir">Dirección de entrega</label>
-    <input type="text" id="dir" placeholder="Ej: Calle, número, villa o referencia (o “retiro en local”)" autocomplete="street-address">
+    <input type="text" id="dir" placeholder="Ej: Calle, número, villa o referencia (o “retiro en local”)" autocomplete="address-line1" enterkeyhint="done">
+    <p class="small" style="margin:-8px 0 14px">Escribe aquí tu dirección y se agrega sola al mensaje.</p>
     <h3 style="font-size:22px;margin-bottom:8px">Mensaje para enviar</h3>
     <textarea id="msg" readonly aria-label="Mensaje del pedido"></textarea>
     <div class="acts"><button class="btn" id="copy">Copiar pedido</button><span id="wa"></span></div>
@@ -912,7 +913,7 @@ function renderCart(){
     <span class="price">${clp(LT(p,q))}</span></div>`}).join('')
     :'<p class="small">Aún no agregas productos. Toca “Agregar” en cualquier producto.</p>';
   $('#tot').textContent=clp(tot);$('#cartCount').textContent=n;if(window.fabUpd)fabUpd(n,clp(tot));
-  const m=items.length?'Hola, El Bajón de las Mascotas. Quiero hacer este pedido:\n'+items.map(p=>`• ${cart[p.id]} x ${p.nombre}${p.peso?' ('+p.peso+')':''} — ${clp(LT(p,cart[p.id]))}${p.promo&&cart[p.id]>=p.promo.n?' (con oferta '+p.promo.n+' x '+clp(p.promo.p)+')':''}`).join('\n')+`\nTotal: ${clp(tot)}\nDirección de entrega: ${$('#dir').value.trim()}`:'';
+  const m=items.length?'Hola, El Bajón de las Mascotas. Quiero hacer este pedido:\n'+items.map(p=>`• ${cart[p.id]} x ${p.nombre}${p.peso?' ('+p.peso+')':''} — ${clp(LT(p,cart[p.id]))}${p.promo&&cart[p.id]>=p.promo.n?' (con oferta '+p.promo.n+' x '+clp(p.promo.p)+')':''}`).join('\n')+`\nTotal: ${clp(tot)}${$('#dir').value.trim()?'\nDirección de entrega: '+$('#dir').value.trim():''}`:'';
   $('#msg').value=m;
   $('#wa').innerHTML=WHATSAPP&&m?`<a class="btn" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}" target="_blank" rel="noopener">Enviar por WhatsApp</a>`:'';
 }
@@ -931,6 +932,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 $('#dAdd').onclick=()=>{add(cur.id,1);close();$('#pedido').scrollIntoView({behavior:'smooth'})};
 $('#q').addEventListener('input',grid);
 try{$('#dir').value=localStorage.getItem('bajon-dir')||''}catch(e){}
+$('#msg').addEventListener('click',()=>{if(!$('#dir').value.trim()){$('#dir').focus();$('#dir').scrollIntoView({block:'center'})}});
+$('#dir').addEventListener('keydown',e=>{if(e.key==='Enter')$('#dir').blur()});
 $('#dir').addEventListener('input',()=>{try{localStorage.setItem('bajon-dir',$('#dir').value)}catch(e){}renderCart()});
 renderCart();
 {let inView=false,cnt=0;const fab=$('#fab'),upd=()=>{const s=cnt>0&&!inView;fab.classList.toggle('show',s);document.body.classList.toggle('hasfab',cnt>0);fab.tabIndex=s?0:-1};
