@@ -92,6 +92,7 @@ button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:
       <button class="chip" data-f="gato" aria-pressed="false">Gatos</button>
       <button class="chip" data-f="otras" aria-pressed="false">Otras mascotas</button>
       <button class="chip" data-f="snack" aria-pressed="false">Snacks</button>
+      <button class="chip" data-f="antiparasitario" aria-pressed="false">Antiparasitarios</button>
       <button class="chip" data-f="aseo" aria-pressed="false">Arena para gatos</button>
       <button class="chip" data-f="limpieza" aria-pressed="false">Productos de aseo</button>
       <button class="chip" data-f="piscina" aria-pressed="false">Productos de piscina</button>
@@ -192,7 +193,7 @@ button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:
   <h2 class="sec-h">Conoce nuestro local</h2>
   <p class="horario"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Horario:</b> Lunes a sábado de 10:30 a 14:00 y de 16:30 a 20:00. Domingo: local cerrado, solo delivery hasta las 16:00, previamente acordado por WhatsApp</span></p>
   <p class="horario"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></svg><span><b>Medios de pago:</b> Efectivo, transferencia, y débito o crédito con máquina Mercado Pago</span></p>
-  <p class="small" style="font-size:15px;margin:0 0 14px">Para ver productos y precios, toca una categoría arriba: Perros, Gatos, Otras mascotas, Snacks, Arena, Aseo, Piscina, Huevos o Promociones. También puedes usar el buscador.</p>
+  <p class="small" style="font-size:15px;margin:0 0 14px">Para ver productos y precios, toca una categoría arriba: Perros, Gatos, Otras mascotas, Snacks, Antiparasitarios, Arena, Aseo, Piscina, Huevos o Promociones. También puedes usar el buscador.</p>
   <div class="gal" id="gal" tabindex="0" aria-label="Fotos del local">
     <figure><img src="local-5.jpg" alt="Te esperamos en Av. Lo Narváez 5850, local 3, Olmué" width="1100" height="825" loading="lazy"><figcaption>Te esperamos en Av. Lo Narváez 5850, local 3, Olmué</figcaption></figure>
     <figure><img src="local-2.jpg" alt="Alimento, arena y aseo para tu gato" width="825" height="1100" loading="lazy"><figcaption>Alimento, arena y aseo para tu gato</figcaption></figure>
@@ -509,6 +510,10 @@ const P = [
    desc:'Arena sanitaria premium de bentonita para gatos, aroma lavanda, que forma bolitas rápido y controla los olores.',
    ben:['Bentonita premium','Forma bolitas rápido, fácil de limpiar','Control de olores','Baja en polvo','Libre de químicos dañinos','Aroma lavanda'],
    ficha:[['Marca','YousnPet'],['Tipo','Arena sanitaria de bentonita'],['Aroma','Lavanda'],['Formato','8 kg']]},
+  {id:'sinpulshampoo', img:'anti-sinpul-shampoo.jpg', tipo:'antiparasitario', marca:'Drag Pharma', nombre:'Sinpul Shampoo antiparasitario para perros', peso:'300 ml', precio:6100,
+   desc:'Shampoo antiparasitario de uso veterinario para perros, de Drag Pharma. Elimina pulgas y garrapatas mientras lo bañas.',
+   ben:['Elimina pulgas y garrapatas','Con permetrina y propoxur','Uso externo en perros','Marca veterinaria Drag Pharma'],
+   ficha:[['Marca','Drag Pharma'],['Producto','Sinpul Shampoo'],['Para','Perros'],['Uso','Externo, veterinario'],['Principios activos','Permetrina y propoxur'],['Formato','Frasco 300 ml']]},
   {id:'turbo10', img:'arena-turbo-10.jpg', tipo:'aseo', marca:'Turbo Clean', nombre:'Turbo Clean arena carbón activado lavanda 10 kg', peso:'10 kg / 12,5 L', precio:16500,
    desc:'Arena sanitaria aglutinante con carbón activado y fórmula odor control, aroma lavanda.',
    ben:['Con carbón activado para controlar olores','99% libre de polvo','Aglutina en 8 segundos','Mayor duración y rendimiento','Aroma lavanda'],
@@ -873,7 +878,9 @@ const EG=[{id:'super',c:'Super',b:4600,u:250,n:20},{id:'extra',c:'Extra',b:5700,
 EG.forEach(e=>{P.push({id:'huevo-'+e.id+'-b',tipo:'huevo',nombre:'Huevos '+e.c+' (bandeja de '+e.n+')',peso:'',precio:e.b},{id:'huevo-'+e.id+'-u',tipo:'huevo',nombre:'Huevos '+e.c+' (unidad)',peso:'',precio:e.u})});
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const LBL={perro:'Perros',gato:'Gatos',otras:'Otras mascotas',snack:'Snacks',aseo:'Arena para gatos',limpieza:'Productos de aseo',piscina:'Productos de piscina',promo:'Promociones'},ORD={perro:0,gato:1,otras:2,snack:3,aseo:4,limpieza:5,piscina:6};
+const LBL={perro:'Perros',gato:'Gatos',otras:'Otras mascotas',snack:'Snacks',antiparasitario:'Antiparasitarios',aseo:'Arena para gatos',limpieza:'Productos de aseo',piscina:'Productos de piscina',promo:'Promociones'},ORD={perro:0,gato:1,otras:2,snack:3,antiparasitario:3.5,aseo:4,limpieza:5,piscina:6};
+// La categoría Antiparasitarios se oculta mientras no tenga productos
+document.querySelectorAll('.chip[data-f="antiparasitario"]').forEach(b=>{if(!P.some(p=>p.tipo==='antiparasitario'&&!p.oculto))b.style.display='none'});
 const LT=(p,q)=>p.promo?Math.floor(q/p.promo.n)*p.promo.p+(q%p.promo.n)*p.precio:q*p.precio;
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const clp=n=>'$'+n.toLocaleString('es-CL');
