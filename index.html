@@ -950,7 +950,7 @@ document.addEventListener('click',e=>{
   if(t.dataset.add){add(t.dataset.add,1);t.textContent='¡Agregado!';setTimeout(()=>t.textContent='Agregar',1200)}
   if(t.dataset.inc)add(t.dataset.inc,1);
   if(t.dataset.dec)add(t.dataset.dec,-1);
-  if(t.dataset.f){filtro=filtro===t.dataset.f?'todos':t.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===filtro));grid();if(t.classList.contains('sticker')||(filtro!=='todos'&&(innerWidth<=800||matchMedia('(pointer:coarse)').matches)))irA(filtro==='huevo'?$('#huevos'):$('#catalogo'))}
+  if(t.dataset.f){filtro=filtro===t.dataset.f?'todos':t.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===filtro));grid();if(t.classList.contains('sticker')||filtro!=='todos')irA(filtro==='huevo'?$('#huevos'):$('#catalogo'))}
   if(t.dataset.t){tab=t.dataset.t;pane()}
 });
 $('#dClose').onclick=close;
